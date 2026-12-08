@@ -1,0 +1,421 @@
+country,id,n_hits,journal_hits,preprint_hits,first_year,example_title,err,variant_hits,pub_any
+Japan (UMIN),UMIN000038902,0.0,0.0,0.0,0.0,,0,0,False
+Japan (UMIN),UMIN000038925,0.0,0.0,0.0,0.0,,0,0,False
+Japan (UMIN),UMIN000038932,0.0,0.0,0.0,0.0,,0,0,False
+Japan (UMIN),UMIN000038938,0.0,0.0,0.0,0.0,,0,0,False
+Japan (UMIN),UMIN000038947,0.0,0.0,0.0,0.0,,0,0,False
+Japan (UMIN),UMIN000038953,0.0,0.0,0.0,0.0,,0,0,False
+Japan (UMIN),UMIN000038954,0.0,0.0,0.0,0.0,,0,0,False
+Japan (UMIN),UMIN000038962,1.0,1.0,0.0,2025.0,The cytokine profile correlates with less tumor-infiltrating lymphocytes in luminal A breast cancer.,0,0,True
+Japan (UMIN),UMIN000038978,0.0,0.0,0.0,0.0,,0,0,False
+Japan (UMIN),UMIN000038989,1.0,1.0,0.0,2022.0,Effects of volume-targeted pressure-controlled inverse ratio ventilation on functional residual capacity and dead space ,0,0,True
+Japan (UMIN),UMIN000038990,0.0,0.0,0.0,0.0,,0,0,False
+Japan (UMIN),UMIN000039010,0.0,0.0,0.0,0.0,,0,0,False
+Japan (UMIN),UMIN000039014,0.0,0.0,0.0,0.0,,0,0,False
+Japan (UMIN),UMIN000039015,0.0,0.0,0.0,0.0,,0,0,False
+Japan (UMIN),UMIN000039018,1.0,1.0,0.0,2026.0,Safety and Effectiveness of Lisdexamfetamine Dimesylate in Children and Adolescents with ADHD in Japan: An Interim Analy,0,0,True
+Japan (UMIN),UMIN000039019,0.0,0.0,0.0,0.0,,0,0,False
+Japan (UMIN),UMIN000039037,0.0,0.0,0.0,0.0,,0,0,False
+Japan (UMIN),UMIN000039040,2.0,1.0,1.0,2021.0,Associations of coprescribed medications for chronic comorbid conditions in very old adults with clinical dementia: a re,0,0,True
+Japan (UMIN),UMIN000039042,0.0,0.0,0.0,0.0,,0,0,False
+Japan (UMIN),UMIN000039045,1.0,1.0,0.0,2021.0,Radiosensitization using hydrogen peroxide in patients with cervical cancer.,0,0,True
+Japan (UMIN),UMIN000039048,0.0,0.0,0.0,0.0,,0,0,False
+Japan (UMIN),UMIN000039051,0.0,0.0,0.0,0.0,,0,0,False
+Japan (UMIN),UMIN000039053,0.0,0.0,0.0,0.0,,0,0,False
+Japan (UMIN),UMIN000039057,0.0,0.0,0.0,0.0,,0,0,False
+Japan (UMIN),UMIN000039059,0.0,0.0,0.0,0.0,,0,0,False
+Japan (UMIN),UMIN000039061,0.0,0.0,0.0,0.0,,0,0,False
+Japan (UMIN),UMIN000039062,0.0,0.0,0.0,0.0,,0,0,False
+Japan (UMIN),UMIN000039063,0.0,0.0,0.0,0.0,,0,0,False
+Japan (UMIN),UMIN000039067,0.0,0.0,0.0,0.0,,0,0,False
+Japan (UMIN),UMIN000039068,0.0,0.0,0.0,0.0,,0,0,False
+Japan (UMIN),UMIN000039069,3.0,3.0,0.0,2021.0,The seroprevalence of neutralizing antibodies against the adeno-associated virus capsids in Japanese hemophiliacs.,0,0,True
+Japan (UMIN),UMIN000039070,0.0,0.0,0.0,0.0,,0,0,False
+Japan (UMIN),UMIN000039071,0.0,0.0,0.0,0.0,,0,0,False
+Japan (UMIN),UMIN000039072,0.0,0.0,0.0,0.0,,0,0,False
+Japan (UMIN),UMIN000039077,0.0,0.0,0.0,0.0,,0,0,False
+Japan (UMIN),UMIN000039079,0.0,0.0,0.0,0.0,,0,0,False
+Japan (UMIN),UMIN000039080,0.0,0.0,0.0,0.0,,0,0,False
+Japan (UMIN),UMIN000039081,0.0,0.0,0.0,0.0,,0,0,False
+Japan (UMIN),UMIN000039082,0.0,0.0,0.0,0.0,,0,0,False
+Japan (UMIN),UMIN000039083,1.0,0.0,1.0,0.0,,0,0,False
+Japan (UMIN),UMIN000039086,1.0,1.0,0.0,2022.0,Effects of <i>Lactobacillus gasseri</i> CP2305 on Mild Menopausal Symptoms in Middle-Aged Women.,0,0,True
+Japan (UMIN),UMIN000039089,0.0,0.0,0.0,0.0,,0,0,False
+Japan (UMIN),UMIN000039100,0.0,0.0,0.0,0.0,,0,0,False
+Japan (UMIN),UMIN000039101,0.0,0.0,0.0,0.0,,0,0,False
+Japan (UMIN),UMIN000039104,0.0,0.0,0.0,0.0,,0,0,False
+Japan (UMIN),UMIN000039106,0.0,0.0,0.0,0.0,,0,0,False
+Japan (UMIN),UMIN000039108,0.0,0.0,0.0,0.0,,0,0,False
+Japan (UMIN),UMIN000039109,0.0,0.0,0.0,0.0,,0,0,False
+Japan (UMIN),UMIN000039115,1.0,1.0,0.0,2020.0,The Preventive Effect of Lactoferrin-Containing Yogurt on Gastroenteritis in Nursery School Children-Intervention Study ,0,0,True
+Japan (UMIN),UMIN000039119,0.0,0.0,0.0,0.0,,0,0,False
+Japan (UMIN),UMIN000039120,1.0,1.0,0.0,2022.0,"Evaluation of the Effect of Topiroxostat on Renal Function in Patients with Hyperuricemia: STOP-C Study, a Retrospective",0,0,True
+Japan (UMIN),UMIN000039121,0.0,0.0,0.0,0.0,,0,0,False
+Japan (UMIN),UMIN000039123,0.0,0.0,0.0,0.0,,0,0,False
+Japan (UMIN),UMIN000039125,0.0,0.0,0.0,0.0,,0,0,False
+Japan (UMIN),UMIN000039128,0.0,0.0,0.0,0.0,,0,0,False
+Japan (UMIN),UMIN000039129,0.0,0.0,0.0,0.0,,0,0,False
+Japan (UMIN),UMIN000039132,0.0,0.0,0.0,0.0,,0,0,False
+Japan (UMIN),UMIN000039135,0.0,0.0,0.0,0.0,,0,0,False
+Japan (UMIN),UMIN000039138,0.0,0.0,0.0,0.0,,0,0,False
+Japan (UMIN),UMIN000039139,0.0,0.0,0.0,0.0,,0,0,False
+Japan (UMIN),UMIN000039140,0.0,0.0,0.0,0.0,,0,0,False
+Japan (UMIN),UMIN000039147,0.0,0.0,0.0,0.0,,0,0,False
+Japan (UMIN),UMIN000039150,0.0,0.0,0.0,0.0,,0,0,False
+Japan (UMIN),UMIN000039151,1.0,1.0,0.0,2026.0,&lt;b&gt;Sialic acid-responsive&lt;/b&gt; &lt;i&gt;&lt;b&gt;Parabacteroides&lt;/b&gt;&lt;/i&gt; &lt;b&gt;is linked to gu,0,0,True
+Japan (UMIN),UMIN000039155,0.0,0.0,0.0,0.0,,0,0,False
+Japan (UMIN),UMIN000039156,0.0,0.0,0.0,0.0,,0,0,False
+Japan (UMIN),UMIN000039157,0.0,0.0,0.0,0.0,,0,0,False
+Japan (UMIN),UMIN000039159,0.0,0.0,0.0,0.0,,0,0,False
+Japan (UMIN),UMIN000039160,0.0,0.0,0.0,0.0,,0,0,False
+Japan (UMIN),UMIN000039164,0.0,0.0,0.0,0.0,,0,0,False
+Japan (UMIN),UMIN000039167,1.0,1.0,0.0,2026.0,Sequential Immune Activation of Effector T Cells as Biomarkers of Response to Durvalumab in Patients with Locally Advanc,0,0,True
+Japan (UMIN),UMIN000039168,0.0,0.0,0.0,0.0,,0,0,False
+Japan (UMIN),UMIN000039174,0.0,0.0,0.0,0.0,,0,0,False
+Japan (UMIN),UMIN000039182,0.0,0.0,0.0,0.0,,0,0,False
+Japan (UMIN),UMIN000039184,0.0,0.0,0.0,0.0,,0,0,False
+Japan (UMIN),UMIN000039188,0.0,0.0,0.0,0.0,,0,0,False
+Japan (UMIN),UMIN000039194,0.0,0.0,0.0,0.0,,0,0,False
+Japan (UMIN),UMIN000039196,0.0,0.0,0.0,0.0,,0,0,False
+Japan (UMIN),UMIN000039198,0.0,0.0,0.0,0.0,,0,0,False
+Japan (UMIN),UMIN000039199,1.0,1.0,0.0,2021.0,Administration of a standard dose of vonoprazan fumarate delays gastric emptying in Japanese healthy adults: a prospecti,0,0,True
+Japan (UMIN),UMIN000039202,3.0,2.0,1.0,2020.0,Decreased sphingomyelin (t34:1) is a candidate predictor for lung squamous cell carcinoma recurrence after radical surge,0,0,True
+Japan (UMIN),UMIN000039203,,,,,,1,0,False
+Japan (UMIN),UMIN000039204,4.0,2.0,2.0,2021.0,A rise-assisting robot extends life space and improves facial expressions of nursing home residents.,0,0,True
+Japan (UMIN),UMIN000039205,36.0,35.0,1.0,2021.0,"Validation of a methylation-based, tissue-free MRD assay in colorectal cancer patients from the GALAXY study.",0,0,True
+Japan (UMIN),UMIN000039208,0.0,0.0,0.0,0.0,,0,0,False
+Japan (UMIN),UMIN000039211,,,,,,1,0,False
+Japan (UMIN),UMIN000039214,0.0,0.0,0.0,0.0,,0,0,False
+Japan (UMIN),UMIN000039215,0.0,0.0,0.0,0.0,,0,0,False
+Japan (UMIN),UMIN000039222,0.0,0.0,0.0,0.0,,0,0,False
+Japan (UMIN),UMIN000039225,0.0,0.0,0.0,0.0,,0,0,False
+Japan (UMIN),UMIN000039226,2.0,2.0,0.0,2021.0,Japanese nationwide observational multicenter study of tumor BRCA1/2 variant testing in advanced ovarian cancer.,0,0,True
+Japan (UMIN),UMIN000039230,1.0,1.0,0.0,2020.0,Randomized Phase II Study of First-Line Biweekly Gemcitabine and Carboplatin Versus Biweekly Gemcitabine and Carboplatin,0,0,True
+Japan (UMIN),UMIN000039232,0.0,0.0,0.0,0.0,,0,0,False
+Japan (UMIN),UMIN000039233,0.0,0.0,0.0,0.0,,0,0,False
+Japan (UMIN),UMIN000039236,1.0,1.0,0.0,2026.0,Improvement effect of synbiotics intake on stool frequency in constipation-prone healthy participants: placebo-controlle,0,0,True
+Japan (UMIN),UMIN000039242,0.0,0.0,0.0,0.0,,0,0,False
+Japan (UMIN),UMIN000039243,0.0,0.0,0.0,0.0,,0,0,False
+Japan (UMIN),UMIN000039246,0.0,0.0,0.0,0.0,,0,0,False
+Japan (UMIN),UMIN000039247,0.0,0.0,0.0,0.0,,0,0,False
+Japan (UMIN),UMIN000039250,0.0,0.0,0.0,0.0,,0,0,False
+Japan (UMIN),UMIN000039252,0.0,0.0,0.0,0.0,,0,0,False
+Japan (UMIN),UMIN000039255,0.0,0.0,0.0,0.0,,0,0,False
+Japan (UMIN),UMIN000039260,0.0,0.0,0.0,0.0,,0,0,False
+Japan (UMIN),UMIN000039262,0.0,0.0,0.0,0.0,,0,0,False
+Japan (UMIN),UMIN000039263,0.0,0.0,0.0,0.0,,0,0,False
+Japan (UMIN),UMIN000039264,0.0,0.0,0.0,0.0,,0,0,False
+Japan (UMIN),UMIN000039265,0.0,0.0,0.0,0.0,,0,0,False
+Japan (UMIN),UMIN000039267,0.0,0.0,0.0,0.0,,0,0,False
+Japan (UMIN),UMIN000039271,0.0,0.0,0.0,0.0,,0,0,False
+Japan (UMIN),UMIN000039276,0.0,0.0,0.0,0.0,,0,0,False
+Japan (UMIN),UMIN000039287,0.0,0.0,0.0,0.0,,0,0,False
+Japan (UMIN),UMIN000039288,1.0,1.0,0.0,2020.0,Impact on dose distribution and volume changes of a bioabsorbable polyglycolic acid spacer during chemo-proton therapy f,0,0,True
+Japan (UMIN),UMIN000039300,0.0,0.0,0.0,0.0,,0,0,False
+Japan (UMIN),UMIN000039303,0.0,0.0,0.0,0.0,,0,0,False
+Japan (UMIN),UMIN000039304,0.0,0.0,0.0,0.0,,0,0,False
+Japan (UMIN),UMIN000039305,0.0,0.0,0.0,0.0,,0,0,False
+Japan (UMIN),UMIN000039307,1.0,1.0,0.0,2026.0,Diagnostic Concordance Using Japan Narrow-band Imaging Expert Team Classification for Diagnosing Colorectal Neoplasms: A,0,0,True
+Japan (UMIN),UMIN000039310,1.0,1.0,0.0,2022.0,Neuromuscular Electrical Stimulation during Hemodialysis Suppresses Postprandial Hyperglycemia in Patients with End-Stag,0,0,True
+Japan (UMIN),UMIN000039312,0.0,0.0,0.0,0.0,,0,0,False
+Japan (UMIN),UMIN000039315,0.0,0.0,0.0,0.0,,0,0,False
+Japan (UMIN),UMIN000039320,0.0,0.0,0.0,0.0,,0,0,False
+Japan (UMIN),UMIN000039321,1.0,1.0,0.0,2022.0,Physiological and Psychological Responses of Viewing a Waterfall Image: A Crossover Study.,0,0,True
+Japan (UMIN),UMIN000039323,0.0,0.0,0.0,0.0,,0,0,False
+Japan (UMIN),UMIN000039340,0.0,0.0,0.0,0.0,,0,0,False
+Japan (UMIN),UMIN000039346,0.0,0.0,0.0,0.0,,0,0,False
+Japan (jRCT),jRCT1020190017,1.0,1.0,0.0,2020.0,Analysis of mutational and proteomic heterogeneity of gastric cancer suggests an effective pipeline to monitor post-trea,0,0,True
+Japan (jRCT),jRCT1080225004,0.0,0.0,0.0,0.0,,0,0,False
+Japan (jRCT),jRCT1080225008,0.0,0.0,0.0,0.0,,0,0,False
+Japan (jRCT),jRCT1080225016,0.0,0.0,0.0,0.0,,0,0,False
+Japan (jRCT),jRCT1080225023,0.0,0.0,0.0,0.0,,0,0,False
+Japan (jRCT),jRCT1080225033,0.0,0.0,0.0,0.0,,0,0,False
+Japan (jRCT),jRCT1080225042,0.0,0.0,0.0,0.0,,0,0,False
+Japan (jRCT),jRCT1080225043,0.0,0.0,0.0,0.0,,0,0,False
+Japan (jRCT),jRCT2080225001,1.0,1.0,0.0,2024.0,Dipeptidylpeptidase-4-targeted activatable fluorescent probes visualize senescent cells.,0,0,True
+Japan (jRCT),jRCT2080225002,0.0,0.0,0.0,0.0,,0,0,False
+Japan (jRCT),jRCT2080225003,0.0,0.0,0.0,0.0,,0,0,False
+Japan (jRCT),jRCT2080225005,0.0,0.0,0.0,0.0,,0,0,False
+Japan (jRCT),jRCT2080225006,0.0,0.0,0.0,0.0,,0,0,False
+Japan (jRCT),jRCT2080225009,0.0,0.0,0.0,0.0,,0,0,False
+Japan (jRCT),jRCT2080225010,0.0,0.0,0.0,0.0,,0,0,False
+Japan (jRCT),jRCT2080225012,0.0,0.0,0.0,0.0,,0,0,False
+Japan (jRCT),jRCT2080225013,0.0,0.0,0.0,0.0,,0,0,False
+Japan (jRCT),jRCT2080225014,0.0,0.0,0.0,0.0,,0,0,False
+Japan (jRCT),jRCT2080225018,0.0,0.0,0.0,0.0,,0,0,False
+Japan (jRCT),jRCT2080225020,0.0,0.0,0.0,0.0,,0,0,False
+Japan (jRCT),jRCT2080225022,1.0,1.0,0.0,2024.0,"Phase III, open-label, single-arm study of a new MMR vaccine (JVC-001); measles AIK-C, mumps RIT 4385, rubella Takahashi",0,0,True
+Japan (jRCT),jRCT2080225024,0.0,0.0,0.0,0.0,,0,0,False
+Japan (jRCT),jRCT2080225025,0.0,0.0,0.0,0.0,,0,0,False
+Japan (jRCT),jRCT2080225026,0.0,0.0,0.0,0.0,,0,0,False
+Japan (jRCT),jRCT2080225027,0.0,0.0,0.0,0.0,,0,0,False
+Japan (jRCT),jRCT2080225028,0.0,0.0,0.0,0.0,,0,0,False
+Japan (jRCT),jRCT2080225029,0.0,0.0,0.0,0.0,,0,0,False
+Japan (jRCT),jRCT2080225030,1.0,1.0,0.0,2024.0,Phase 2 study of glucarpidase in patients with delayed methotrexate elimination after high-dose methotrexate therapy.,0,0,True
+Japan (jRCT),jRCT2080225031,0.0,0.0,0.0,0.0,,0,0,False
+Japan (jRCT),jRCT2080225032,0.0,0.0,0.0,0.0,,0,0,False
+Japan (jRCT),jRCT2080225034,0.0,0.0,0.0,0.0,,0,0,False
+Japan (jRCT),jRCT2080225035,0.0,0.0,0.0,0.0,,0,0,False
+Japan (jRCT),jRCT2080225036,0.0,0.0,0.0,0.0,,0,0,False
+Japan (jRCT),jRCT2080225037,0.0,0.0,0.0,0.0,,0,0,False
+Japan (jRCT),jRCT2080225038,0.0,0.0,0.0,0.0,,0,0,False
+Japan (jRCT),jRCT2080225039,0.0,0.0,0.0,0.0,,0,0,False
+Japan (jRCT),jRCT2080225040,1.0,1.0,0.0,2023.0,Combined Efficacy of Systemically Acting Diclofenac Sodium Patch and Alpha-2-Delta Calcium Channel Ligand in Chronic Low,0,0,True
+Japan (jRCT),jRCT2080225041,0.0,0.0,0.0,0.0,,0,0,False
+Japan (jRCT),jRCTa021190016,0.0,0.0,0.0,0.0,,0,0,False
+Japan (jRCT),jRCTa040190110,0.0,0.0,0.0,0.0,,0,0,False
+Japan (jRCT),jRCTb030190173,2.0,2.0,0.0,2022.0,Efficacy and safety of autologous adipose-derived stem cells combined with platelet-rich plasma for periodontal regenera,0,0,True
+Japan (jRCT),jRCTb030190188,0.0,0.0,0.0,0.0,,0,0,False
+Japan (jRCT),jRCTb060190031,1.0,1.0,0.0,2025.0,Human stem cells for decompensated cirrhosis in adults.,0,0,True
+Japan (jRCT),jRCTc030190174,0.0,0.0,0.0,0.0,,0,0,False
+Japan (jRCT),jRCTc030190182,0.0,0.0,0.0,0.0,,0,0,False
+Japan (jRCT),jRCTc030190183,0.0,0.0,0.0,0.0,,0,0,False
+Japan (jRCT),jRCTc030190195,5.0,5.0,0.0,2024.0,Therapeutic cancer vaccines in pancreatic cancer.,0,0,True
+Japan (jRCT),jRCTc040190103,0.0,0.0,0.0,0.0,,0,0,False
+Japan (jRCT),jRCTc071190041,0.0,0.0,0.0,0.0,,0,0,False
+Japan (jRCT),jRCTs031190192,0.0,0.0,0.0,0.0,,0,0,False
+Japan (jRCT),jRCTs051190097,1.0,1.0,0.0,2022.0,"Phase III, international, multicentre, double-blind, dose increment, parallel-arm, randomised controlled trial of duloxe",0,0,True
+Thailand,TCTR20200101001,0.0,0.0,0.0,0.0,,0,0,False
+Thailand,TCTR20200102001,0.0,0.0,0.0,0.0,,0,0,False
+Thailand,TCTR20200102002,1.0,1.0,0.0,2024.0,Survival rates in comprehensive conservative care compared to dialysis therapy in elderly end-stage kidney disease patie,0,0,True
+Thailand,TCTR20200103001,0.0,0.0,0.0,0.0,,0,0,False
+Thailand,TCTR20200104001,0.0,0.0,0.0,0.0,,0,0,False
+Thailand,TCTR20200104002,1.0,1.0,0.0,2022.0,The effectiveness of emotional freedom techniques (EFT) on depression of postmenopausal women: a randomized controlled t,0,0,True
+Thailand,TCTR20200105001,0.0,0.0,0.0,0.0,,0,0,False
+Thailand,TCTR20200105003,1.0,1.0,0.0,2022.0,A randomized double-blind controlled study comparing erector spinae plane block and thoracic paravertebral block for pos,0,0,True
+Thailand,TCTR20200105004,0.0,0.0,0.0,0.0,,0,0,False
+Thailand,TCTR20200105005,0.0,0.0,0.0,0.0,,0,0,False
+Thailand,TCTR20200105006,0.0,0.0,0.0,0.0,,0,0,False
+Thailand,TCTR20200106001,0.0,0.0,0.0,0.0,,0,0,False
+Thailand,TCTR20200106002,0.0,0.0,0.0,0.0,,0,0,False
+Thailand,TCTR20200106003,1.0,1.0,0.0,2023.0,Ultrasonic Bone Scalpel versus Conventional Technique for Thoracolumbar Spinal Decompression: A Prospective Randomized C,0,0,True
+Thailand,TCTR20200106004,0.0,0.0,0.0,0.0,,0,0,False
+Thailand,TCTR20200106005,1.0,1.0,0.0,2023.0,Does Cognitive-Physical Dual-Task Training Have Better Clinical Outcomes than Cognitive Single-Task Training Does? A Sin,0,0,True
+Thailand,TCTR20200106006,1.0,1.0,0.0,2020.0,Comparisons of complications between extended latissimus dorsi flap and latissimus dorsi flap in total breast reconstruc,0,0,True
+Thailand,TCTR20200106007,0.0,0.0,0.0,0.0,,0,0,False
+Thailand,TCTR20200106008,0.0,0.0,0.0,0.0,,0,0,False
+Thailand,TCTR20200106009,0.0,0.0,0.0,0.0,,0,0,False
+Thailand,TCTR20200107001,0.0,0.0,0.0,0.0,,0,0,False
+Thailand,TCTR20200107002,0.0,0.0,0.0,0.0,,0,0,False
+Thailand,TCTR20200107003,0.0,0.0,0.0,0.0,,0,0,False
+Thailand,TCTR20200107005,0.0,0.0,0.0,0.0,,0,1,True
+Thailand,TCTR20200108001,0.0,0.0,0.0,0.0,,0,0,False
+Thailand,TCTR20200108002,0.0,0.0,0.0,0.0,,0,0,False
+Thailand,TCTR20200109001,0.0,0.0,0.0,0.0,,0,0,False
+Thailand,TCTR20200109002,0.0,0.0,0.0,0.0,,0,0,False
+Thailand,TCTR20200111001,0.0,0.0,0.0,0.0,,0,0,False
+Thailand,TCTR20200111002,0.0,0.0,0.0,0.0,,0,0,False
+Thailand,TCTR20200112001,0.0,0.0,0.0,0.0,,0,0,False
+Thailand,TCTR20200114001,0.0,0.0,0.0,0.0,,0,0,False
+Thailand,TCTR20200114002,0.0,0.0,0.0,0.0,,0,0,False
+Thailand,TCTR20200114004,1.0,1.0,0.0,2024.0,Association between advanced glycation end products and uveitis/scleritis activity in patients with active immune-mediat,0,0,True
+Thailand,TCTR20200114006,1.0,1.0,0.0,2021.0,<i>Clitoria ternatea</i> Flower Extract Attenuates Postprandial Lipemia and Increases Plasma Antioxidant Status Response,0,0,True
+Thailand,TCTR20200115001,0.0,0.0,0.0,0.0,,0,0,False
+Thailand,TCTR20200116001,0.0,0.0,0.0,0.0,,0,0,False
+Thailand,TCTR20200116002,0.0,0.0,0.0,0.0,,0,0,False
+Thailand,TCTR20200116003,0.0,0.0,0.0,0.0,,0,0,False
+Thailand,TCTR20200116005,0.0,0.0,0.0,0.0,,0,0,False
+Thailand,TCTR20200116006,0.0,0.0,0.0,0.0,,0,0,False
+Thailand,TCTR20200116007,3.0,3.0,0.0,2023.0,Metformin for the treatment of breast cancer: a scoping review of randomized clinical trials.,0,0,True
+Thailand,TCTR20200116008,0.0,0.0,0.0,0.0,,0,0,False
+Thailand,TCTR20200117001,1.0,1.0,0.0,2021.0,An Inconvenient Truth of Clinical Assessment and Indocyanine Green Angiography Precise Marking for Indeterminate Burn Ex,0,0,True
+Thailand,TCTR20200117002,0.0,0.0,0.0,0.0,,0,0,False
+Thailand,TCTR20200120001,0.0,0.0,0.0,0.0,,0,0,False
+Thailand,TCTR20200120002,0.0,0.0,0.0,0.0,,0,0,False
+Thailand,TCTR20200120003,0.0,0.0,0.0,0.0,,0,0,False
+Thailand,TCTR20200120004,0.0,0.0,0.0,0.0,,0,0,False
+Thailand,TCTR20200121001,0.0,0.0,0.0,0.0,,0,0,False
+Thailand,TCTR20200121002,0.0,0.0,0.0,0.0,,0,0,False
+Thailand,TCTR20200121003,0.0,0.0,0.0,0.0,,0,0,False
+Thailand,TCTR20200121004,0.0,0.0,0.0,0.0,,0,0,False
+Thailand,TCTR20200121005,0.0,0.0,0.0,0.0,,0,0,False
+Thailand,TCTR20200123001,0.0,0.0,0.0,0.0,,0,0,False
+Thailand,TCTR20200123002,1.0,0.0,1.0,0.0,,0,0,False
+Thailand,TCTR20200123003,0.0,0.0,0.0,0.0,,0,0,False
+Thailand,TCTR20200125002,1.0,1.0,0.0,2021.0,Investigating and Comparing the Effect of Teach-Back and Multimedia Teaching Methods on Self-Care in Patients With Diabe,0,0,True
+Thailand,TCTR20200127003,0.0,0.0,0.0,0.0,,0,0,False
+Thailand,TCTR20200128002,0.0,0.0,0.0,0.0,,0,0,False
+Thailand,TCTR20200128003,0.0,0.0,0.0,0.0,,0,0,False
+Thailand,TCTR20200128004,0.0,0.0,0.0,0.0,,0,0,False
+Thailand,TCTR20200128005,0.0,0.0,0.0,0.0,,0,0,False
+Thailand,TCTR20200128006,0.0,0.0,0.0,0.0,,0,0,False
+Thailand,TCTR20200128007,0.0,0.0,0.0,0.0,,0,0,False
+Thailand,TCTR20200129001,0.0,0.0,0.0,0.0,,0,0,False
+Thailand,TCTR20200129003,0.0,0.0,0.0,0.0,,0,0,False
+Thailand,TCTR20200130001,0.0,0.0,0.0,0.0,,0,0,False
+Iran,IRCT20191208045659N2,0.0,0.0,0.0,0.0,,0,0,False
+Iran,IRCT20191209045675N1,0.0,0.0,0.0,0.0,,0,0,False
+Iran,IRCT20191210045681N1,1.0,1.0,0.0,2022.0,Combination of alpha lipoic acid and metformin supplement improve assisted reproductive technologies outcomes in polycys,0,0,True
+Iran,IRCT20191214045729N1,0.0,0.0,0.0,0.0,,0,0,False
+Iran,IRCT20191216045752N1,0.0,0.0,0.0,0.0,,0,0,False
+Iran,IRCT20191217045764N1,0.0,0.0,0.0,0.0,,0,0,False
+Iran,IRCT20191218045773N1,0.0,0.0,0.0,0.0,,0,0,False
+Iran,IRCT20191218045773N2,1.0,1.0,0.0,2022.0,Heparin versus 0.9% sodium chloride locking for prevention of occlusion in central venous catheters in adults.,0,0,True
+Iran,IRCT20191221045840N1,0.0,0.0,0.0,0.0,,0,0,False
+Iran,IRCT20191222045849N1,0.0,0.0,0.0,0.0,,0,0,False
+Iran,IRCT20191222045850N1,0.0,0.0,0.0,0.0,,0,0,False
+Iran,IRCT20191222045854N1,0.0,0.0,0.0,0.0,,0,0,False
+Iran,IRCT20191223045861N1,1.0,1.0,0.0,2021.0,"The effect of vitamin D supplementation on flow-mediated dilatation, oxidized LDL and intracellular adhesion molecule 1 ",0,0,True
+Iran,IRCT20191223045877N1,0.0,0.0,0.0,0.0,,0,0,False
+Iran,IRCT20191224045879N1,1.0,1.0,0.0,2022.0,Support for healthy breastfeeding mothers with healthy term babies.,0,0,True
+Iran,IRCT20191229045926N1,0.0,0.0,0.0,0.0,,0,0,False
+Iran,IRCT20191230045950N1,0.0,0.0,0.0,0.0,,0,0,False
+Iran,IRCT20191231045959N1,1.0,1.0,0.0,2025.0,"Comparison of the effects of empagliflozin and sitagliptin, as an add-on to metformin, on cardio-metabolic and glycemic ",0,0,True
+Iran,IRCT20200104046001N1,2.0,2.0,0.0,2023.0,The effect of oral capsules containing Ocimum basilicum leaf extract on menopausal symptoms in women: a triple-blind ran,0,0,True
+Iran,IRCT20200104046002N1,2.0,2.0,0.0,2023.0,The role of art therapy on quality of life of women with recent pregnancy loss: A randomized clinical trial.,0,0,True
+Iran,IRCT20200105046018N1,0.0,0.0,0.0,0.0,,0,0,False
+Iran,IRCT20200107046044N1,0.0,0.0,0.0,0.0,,0,0,False
+Iran,IRCT20200108046051N1,0.0,0.0,0.0,0.0,,0,0,False
+Iran,IRCT20200119046188N1,0.0,0.0,0.0,0.0,,0,0,False
+Iran,IRCT20200120046202N1,0.0,0.0,0.0,0.0,,0,0,False
+Iran,IRCT20200122046227N1,2.0,2.0,0.0,2021.0,"The effect of an mHealth application based on continuous support and education on fear of childbirth, self-efficacy, and",0,0,True
+China,ChiCTR2000028708,1.0,1.0,0.0,2021.0,Evaluation of efficacy and safety of Qiangzhu-qinggan formula as an adjunctive therapy in adult patients with severe inf,0,0,True
+China,ChiCTR2000028713,0.0,0.0,0.0,0.0,,0,0,False
+China,ChiCTR2000028719,1.0,1.0,0.0,2024.0,High success rate of fiberscope-monitored intubation via a supraglottic airway device BlockBuster TM in good device posi,0,0,True
+China,ChiCTR2000028724,0.0,0.0,0.0,0.0,,0,0,False
+China,ChiCTR2000028728,0.0,0.0,0.0,0.0,,0,0,False
+China,ChiCTR2000028730,0.0,0.0,0.0,0.0,,0,0,False
+China,ChiCTR2000028734,0.0,0.0,0.0,0.0,,0,0,False
+China,ChiCTR2000028749,0.0,0.0,0.0,0.0,,0,0,False
+China,ChiCTR2000028751,0.0,0.0,0.0,0.0,,0,0,False
+China,ChiCTR2000028753,0.0,0.0,0.0,0.0,,0,0,False
+China,ChiCTR2000028762,0.0,0.0,0.0,0.0,,0,0,False
+China,ChiCTR2000028763,1.0,1.0,0.0,2021.0,Mefatinib as first-line treatment of patients with advanced EGFR-mutant non-small-cell lung cancer: a phase Ib/II effica,0,0,True
+China,ChiCTR2000028767,1.0,1.0,0.0,2026.0,Sialidase inhibitor modulates gut microbiota and enhances mucosal protection in the treatment of ulcerative colitis.,0,0,True
+China,ChiCTR2000028770,0.0,0.0,0.0,0.0,,0,0,False
+China,ChiCTR2000028775,0.0,0.0,0.0,0.0,,0,0,False
+China,ChiCTR2000028778,2.0,2.0,0.0,2023.0,"Effects of Beta-Hydroxy-Beta-Methylbutyrate Supplementation on Older Adults with Sarcopenia: A Randomized, Double-Blind,",0,0,True
+China,ChiCTR2000028786,0.0,0.0,0.0,0.0,,0,0,False
+China,ChiCTR2000028792,1.0,1.0,0.0,2022.0,The Effect of Preoperative Methylprednisolone on Postoperative Delirium in Older Patients Undergoing Gastrointestinal Su,0,0,True
+China,ChiCTR2000028797,0.0,0.0,0.0,0.0,,0,0,False
+China,ChiCTR2000028800,0.0,0.0,0.0,0.0,,0,0,False
+China,ChiCTR2000028801,4.0,3.0,1.0,2026.0,Intrathecal CRISPR-edited allogeneic IL-13Rα2 CAR T Cells for recurrent high-grade Glioma: preclinical characterization ,0,0,True
+China,ChiCTR2000028806,0.0,0.0,0.0,0.0,,0,0,False
+China,ChiCTR2000028807,0.0,0.0,0.0,0.0,,0,0,False
+China,ChiCTR2000028815,0.0,0.0,0.0,0.0,,0,0,False
+China,ChiCTR2000028816,0.0,0.0,0.0,0.0,,0,0,False
+China,ChiCTR2000028817,0.0,0.0,0.0,0.0,,0,0,False
+China,ChiCTR2000028819,0.0,0.0,0.0,0.0,,0,0,False
+China,ChiCTR2000028824,0.0,0.0,0.0,0.0,,0,0,False
+China,ChiCTR2000028826,3.0,3.0,0.0,2024.0,Advances in engineered T cell immunotherapy for autoimmune and other non-oncological diseases.,0,0,True
+China,ChiCTR2000028827,1.0,1.0,0.0,2022.0,Effects of Visual Feedback During Balance Training on Knee Function and Balance Ability in Postoperative Patients After ,0,0,True
+China,ChiCTR2000028832,5.0,5.0,0.0,2022.0,"Advanced maternal age, overweight and obese positively correlate to the abnormal plasma glucose among gestational diabet",0,0,True
+China,ChiCTR2000028836,3.0,2.0,1.0,2022.0,Differentially Expressed Proteins in the Serum of Elderly Patients Who Experienced Perioperative Neurocognitive Disorder,0,0,True
+China,ChiCTR2000028845,0.0,0.0,0.0,0.0,,0,0,False
+China,ChiCTR2000028850,0.0,0.0,0.0,0.0,,0,0,False
+China,ChiCTR2000028852,0.0,0.0,0.0,0.0,,0,0,False
+China,ChiCTR2000028862,0.0,0.0,0.0,0.0,,0,0,False
+China,ChiCTR2000028864,0.0,0.0,0.0,0.0,,0,0,False
+China,ChiCTR2000028865,0.0,0.0,0.0,0.0,,0,0,False
+China,ChiCTR2000028877,0.0,0.0,0.0,0.0,,0,0,False
+China,ChiCTR2000028888,1.0,1.0,0.0,2025.0,Effects of Diacylglycerol Oil on Overweight or Obese Patients with Diabetes or Prediabetes: a Single-Arm Trial.,0,0,True
+China,ChiCTR2000028891,0.0,0.0,0.0,0.0,,0,0,False
+China,ChiCTR2000028893,0.0,0.0,0.0,0.0,,0,0,False
+China,ChiCTR2000028895,0.0,0.0,0.0,0.0,,0,0,False
+China,ChiCTR2000028902,0.0,0.0,0.0,0.0,,0,0,False
+China,ChiCTR2000028908,0.0,0.0,0.0,0.0,,0,0,False
+China,ChiCTR2000028914,0.0,0.0,0.0,0.0,,0,0,False
+China,ChiCTR2000028922,3.0,3.0,0.0,2020.0,CD19 and CD30 CAR T-Cell Immunotherapy for High-Risk Classical Hodgkin's Lymphoma.,0,0,True
+China,ChiCTR2000028923,0.0,0.0,0.0,0.0,,0,0,False
+China,ChiCTR2000028947,0.0,0.0,0.0,0.0,,0,0,False
+China,ChiCTR2000028948,0.0,0.0,0.0,0.0,,0,0,False
+China,ChiCTR2000028954,0.0,0.0,0.0,0.0,,0,0,False
+China,ChiCTR2000028956,0.0,0.0,0.0,0.0,,0,0,False
+China,ChiCTR2000028966,2.0,2.0,0.0,2023.0,Frequency-Specific Alterations of Fractional Amplitude of Low-Frequency Fluctuations in Adult-Onset Hypothyroidism.,0,0,True
+China,ChiCTR2000028970,0.0,0.0,0.0,0.0,,0,0,False
+China,ChiCTR2000028973,0.0,0.0,0.0,0.0,,0,0,False
+China,ChiCTR2000028974,0.0,0.0,0.0,0.0,,0,0,False
+China,ChiCTR2000028980,0.0,0.0,0.0,0.0,,0,0,False
+China,ChiCTR2000028981,2.0,2.0,0.0,2020.0,Cohort Profile: Shanghai University of Sport (SUS) Longitudinal Cohort Study of Alumni Health Tracking.,0,0,True
+China,ChiCTR2000028987,0.0,0.0,0.0,0.0,,0,0,False
+China,ChiCTR2000028990,0.0,0.0,0.0,0.0,,0,0,False
+China,ChiCTR2000028996,0.0,0.0,0.0,0.0,,0,0,False
+China,ChiCTR2000029018,0.0,0.0,0.0,0.0,,0,0,False
+China,ChiCTR2000029027,0.0,0.0,0.0,0.0,,0,0,False
+China,ChiCTR2000029029,0.0,0.0,0.0,0.0,,0,0,False
+China,ChiCTR2000029030,0.0,0.0,0.0,0.0,,0,0,False
+China,ChiCTR2000029033,0.0,0.0,0.0,0.0,,0,0,False
+China,ChiCTR2000029042,0.0,0.0,0.0,0.0,,0,0,False
+China,ChiCTR2000029047,0.0,0.0,0.0,0.0,,0,0,False
+China,ChiCTR2000029049,1.0,1.0,0.0,2020.0,Patient-Derived Tumor Organoids for Drug Repositioning in Cancer Care: A Promising Approach in the Era of Tailored Treat,0,0,True
+China,ChiCTR2000029064,0.0,0.0,0.0,0.0,,0,0,False
+China,ChiCTR2000029075,1.0,0.0,1.0,0.0,,0,0,False
+China,ChiCTR2000029077,0.0,0.0,0.0,0.0,,0,0,False
+China,ChiCTR2000029081,0.0,0.0,0.0,0.0,,0,0,False
+China,ChiCTR2000029087,0.0,0.0,0.0,0.0,,0,0,False
+China,ChiCTR2000029094,1.0,1.0,0.0,2021.0,Prevalence and Incidence of Heart Failure Among Urban Patients in China: A National Population-Based Analysis.,0,0,True
+China,ChiCTR2000029099,0.0,0.0,0.0,0.0,,0,0,False
+China,ChiCTR2000029102,0.0,0.0,0.0,0.0,,0,0,False
+China,ChiCTR2000029103,0.0,0.0,0.0,0.0,,0,0,False
+China,ChiCTR2000029110,0.0,0.0,0.0,0.0,,0,0,False
+China,ChiCTR2000029116,0.0,0.0,0.0,0.0,,0,0,False
+China,ChiCTR2000029122,0.0,0.0,0.0,0.0,,0,0,False
+China,ChiCTR2000029133,0.0,0.0,0.0,0.0,,0,0,False
+China,ChiCTR2000029134,0.0,0.0,0.0,0.0,,0,0,False
+China,ChiCTR2000029143,0.0,0.0,0.0,0.0,,0,0,False
+China,ChiCTR2000029147,0.0,0.0,0.0,0.0,,0,0,False
+China,ChiCTR2000029148,0.0,0.0,0.0,0.0,,0,0,False
+China,ChiCTR2000029159,0.0,0.0,0.0,0.0,,0,0,False
+China,ChiCTR2000029161,0.0,0.0,0.0,0.0,,0,0,False
+China,ChiCTR2000029162,1.0,1.0,0.0,2025.0,The Chinese adverse prognosis of very preterm infants (CARE-Preterm) cohort: study design and baseline characteristics f,0,0,True
+China,ChiCTR2000029164,0.0,0.0,0.0,0.0,,0,0,False
+China,ChiCTR2000029167,0.0,0.0,0.0,0.0,,0,0,False
+China,ChiCTR2000029171,0.0,0.0,0.0,0.0,,0,0,False
+China,ChiCTR2000029175,0.0,0.0,0.0,0.0,,0,0,False
+China,ChiCTR2000029176,0.0,0.0,0.0,0.0,,0,0,False
+China,ChiCTR2000029188,0.0,0.0,0.0,0.0,,0,0,False
+China,ChiCTR2000029190,0.0,0.0,0.0,0.0,,0,0,False
+China,ChiCTR2000029219,5.0,5.0,0.0,2020.0,Principal component analysis of morphological features of the aortic arch for predicting the risk for acute type B aorti,0,0,True
+China,ChiCTR2000029228,0.0,0.0,0.0,0.0,,0,0,False
+China,ChiCTR2000029229,0.0,0.0,0.0,0.0,,0,0,False
+China,ChiCTR2000029230,1.0,1.0,0.0,2025.0,"Sitagliptin, a DPP-4 Inhibitor, Effectively Promotes the Healing of Diabetic Foot Ulcer: A Randomized Controlled Trial.",0,0,True
+China,ChiCTR2000029235,0.0,0.0,0.0,0.0,,0,0,False
+China,ChiCTR2000029238,0.0,0.0,0.0,0.0,,0,0,False
+China,ChiCTR2000029242,0.0,0.0,0.0,0.0,,0,0,False
+China,ChiCTR2000029244,0.0,0.0,0.0,0.0,,0,0,False
+China,ChiCTR2000029248,0.0,0.0,0.0,0.0,,0,0,False
+China,ChiCTR2000029254,0.0,0.0,0.0,0.0,,0,0,False
+China,ChiCTR2000029257,0.0,0.0,0.0,0.0,,0,0,False
+China,ChiCTR2000029261,0.0,0.0,0.0,0.0,,0,0,False
+China,ChiCTR2000029264,0.0,0.0,0.0,0.0,,0,0,False
+China,ChiCTR2000029270,0.0,0.0,0.0,0.0,,0,0,False
+China,ChiCTR2000029273,0.0,0.0,0.0,0.0,,0,0,False
+China,ChiCTR2000029285,0.0,0.0,0.0,0.0,,0,0,False
+China,ChiCTR2000029287,0.0,0.0,0.0,0.0,,0,0,False
+China,ChiCTR2000029291,1.0,1.0,0.0,2020.0,The long-term effect of acupuncture for patients with knee osteoarthritis: Study protocol for a randomized controlled tr,0,0,True
+China,ChiCTR2000029302,0.0,0.0,0.0,0.0,,0,0,False
+China,ChiCTR2000029307,1.0,1.0,0.0,2021.0,Efficacy of annual zoledronic acid in initial percutaneous kyphoplasty patients with osteoporotic vertebral compression ,0,0,True
+China,ChiCTR2000029310,1.0,1.0,0.0,2024.0,Robust Artificial Intelligence Tool for Atrial Fibrillation Diagnosis: Novel Development Approach Incorporating Both Atr,0,0,True
+China,ChiCTR2000029315,0.0,0.0,0.0,0.0,,0,0,False
+China,ChiCTR2000029317,0.0,0.0,0.0,0.0,,0,0,False
+China,ChiCTR2000029321,1.0,1.0,0.0,2023.0,Comparison of an online versus conventional multidisciplinary collaborative weight loss programme in type 2 diabetes mel,0,0,True
+China,ChiCTR2000029322,0.0,0.0,0.0,0.0,,0,0,False
+China,ChiCTR2000029329,2.0,2.0,0.0,2022.0,"Effectiveness of 10.6-μm laser therapy for diabetic peripheral neuropathy: A double-blind, randomized controlled trial.",0,0,True
+China,ChiCTR2000029331,2.0,1.0,1.0,2021.0,Investigating Origins of Ventricular Arrhythmia Arising From Right Ventricular Outflow Tract and Comparing Initial Ablat,0,0,True
+China,ChiCTR2000029332,0.0,0.0,0.0,0.0,,0,0,False
+China,ChiCTR2000029335,0.0,0.0,0.0,0.0,,0,0,False
+China,ChiCTR2000029341,0.0,0.0,0.0,0.0,,0,0,False
+China,ChiCTR2000029343,0.0,0.0,0.0,0.0,,0,0,False
+China,ChiCTR2000029345,0.0,0.0,0.0,0.0,,0,0,False
+China,ChiCTR2000029349,0.0,0.0,0.0,0.0,,0,0,False
+China,ChiCTR2000029354,0.0,0.0,0.0,0.0,,0,0,False
+China,ChiCTR2000029357,2.0,2.0,0.0,2023.0,A Review of Therapeutic Approaches for Autism Spectrum Disorder.,0,0,True
+China,ChiCTR2000029364,0.0,0.0,0.0,0.0,,0,0,False
+China,ChiCTR2000029372,0.0,0.0,0.0,0.0,,0,0,False
+China,ChiCTR2000029373,2.0,2.0,0.0,2025.0,APE1 Attenuates ALK Tyrosine Kinase Inhibitors Sensitivity in NPM1-ALK Positive Anaplastic Large Cell Lymphoma.,0,0,True
+China,ChiCTR2000029376,0.0,0.0,0.0,0.0,,0,0,False
+China,ChiCTR2000029379,0.0,0.0,0.0,0.0,,0,0,False
+China,ChiCTR2000029381,11.0,8.0,3.0,2020.0,Reporting and design of randomized controlled trials for COVID-19: A systematic review.,0,0,True
+China,ChiCTR2000029388,0.0,0.0,0.0,0.0,,0,0,False
+China,ChiCTR2000029389,0.0,0.0,0.0,0.0,,0,0,False
+China,ChiCTR2000029393,0.0,0.0,0.0,0.0,,0,0,False
+China,ChiCTR2000029395,0.0,0.0,0.0,0.0,,0,0,False
+China,ChiCTR2000029402,1.0,1.0,0.0,2021.0,Real-time intraoperative glioma diagnosis using fluorescence imaging and deep convolutional neural networks.,0,0,True
+China,ChiCTR2000029403,0.0,0.0,0.0,0.0,,0,0,False
+China,ChiCTR2000029406,0.0,0.0,0.0,0.0,,0,0,False
+China,ChiCTR2000029409,0.0,0.0,0.0,0.0,,0,0,False
+China,ChiCTR2000029415,0.0,0.0,0.0,0.0,,0,0,False
+China,ChiCTR2000029418,8.0,7.0,1.0,2020.0,Guideline-Based Chinese Herbal Medicine Treatment Plus Standard Care for Severe Coronavirus Disease 2019 (G-CHAMPS): Evi,0,0,True
+China,ChiCTR2000029419,1.0,1.0,0.0,2020.0,Salvage camrelizumab plus apatinib for relapsed esophageal neuroendocrine carcinoma after esophagectomy: a case report a,0,0,True
+China,ChiCTR2000029423,0.0,0.0,0.0,0.0,,0,0,False
+China,ChiCTR2000030035,0.0,0.0,0.0,0.0,,0,0,False
