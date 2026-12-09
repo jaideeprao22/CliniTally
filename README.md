@@ -6,6 +6,8 @@ An open tracker of clinical trial results across Asian trial registries. For eac
 
 ## Website
 
+Live site: https://clinitally.vercel.app
+
 The site is static: `index.html` plus the `assets/` folder. It reads `assets/data.json`.
 
 To rebuild the data file after the CSVs change:
