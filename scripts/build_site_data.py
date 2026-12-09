@@ -243,7 +243,7 @@ for t in trials:
         if "paper" in co.get("kind", "").lower():
             t["paper"] = True
     tm = title_matches.get(t["id"])
-    if tm and not t["paper"]:
+    if tm and not t["paper"] and (tm.get("author_match") or tm.get("sim", 0) >= 0.85):
         t["possible"] = tm
 
     # registration timing
