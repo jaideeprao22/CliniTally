@@ -1,0 +1,8 @@
+{
+  "title": "CliniTally: clinical trial results across Asian registries",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [{"name": "Rao M., Jaideep", "orcid": "0009-0003-7421-8280"}],
+  "keywords": ["clinical trials", "trial registration", "results reporting", "publication bias", "research integrity", "Asia"],
+  "description": "Open tracker of clinical trial results across Asian trial registries: data, method and website code."
+}

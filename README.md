@@ -4,6 +4,8 @@ An open tracker of clinical trial results across Asian trial registries. For eac
 
 **Pilot release:** trials registered in January 2020 in six registries: CTRI (India), ChiCTR (China), JPRN-UMIN and jRCT (Japan), TCTR (Thailand) and IRCT (Iran). A total of 917 trials were checked.
 
+The site shows results by registry, sponsor, health area and ethics committee, flags trials registered after enrolment began, scores registry record quality, and offers the data as plain files under `/api`.
+
 ## Website
 
 Live site: https://clinitally.vercel.app

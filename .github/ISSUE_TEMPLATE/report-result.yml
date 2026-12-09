@@ -1,0 +1,34 @@
+name: Report a published result
+description: Tell us about a paper or posted results for a trial listed on CliniTally
+title: "Result found for <trial ID>"
+labels: ["correction"]
+body:
+  - type: input
+    id: trial
+    attributes:
+      label: Trial registry ID
+      placeholder: CTRI/2020/01/022590
+    validations:
+      required: true
+  - type: input
+    id: link
+    attributes:
+      label: Link to the paper or posted results (DOI, PubMed or registry URL)
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What is it?
+      options:
+        - Journal paper
+        - Results posted on the registry
+        - Preprint
+        - Thesis or conference abstract
+        - Trial was withdrawn or never started
+    validations:
+      required: true
+  - type: textarea
+    id: note
+    attributes:
+      label: Anything else we should know
