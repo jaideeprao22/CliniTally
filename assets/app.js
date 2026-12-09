@@ -350,6 +350,21 @@
       '<p class="muted small">' + esc(R.note) + '</p>';
   }
 
+  // ------------------------------------------------------------ history
+  function history() {
+    var H = D.history;
+    var ylabel = function (r) { return esc(r.year) + '<small>' + fmt(r.n) + ' trials · ' + r.months + ' month' + (r.months > 1 ? 's' : '') + '</small>'; };
+    var mrows = H.months.slice().reverse().map(function (r) {
+      return '<tr><td>' + esc(r.month) + '</td><td class="num">' + fmt(r.n) + '</td><td class="num">' + fmt(r.with_paper) + '</td><td class="num"><b>' + r.pct_no_paper + '%</b>' + pctBar(r.pct_no_paper) + '</td><td class="num">' + (r.pct_late == null ? '—' : r.pct_late + '%') + '</td><td class="num">' + fmt(r.industry) + '</td></tr>';
+    }).join("");
+    app.innerHTML = '<h1>Registry history</h1><p class="lede">India\'s CTRI, month by month: how many trials registered each month have a paper that cites the registry ID, and how many were registered after enrolment began.</p>' +
+      '<div class="note">This history is being collected in batches, so months fill in over time. ' + fmt(H.n) + ' trials so far. Newer months have had less time to publish, so their share with no paper will be higher for that reason alone. Figures are not yet hand-checked.</div>' +
+      '<div class="grid kpis">' + kpi(fmt(H.n), "CTRI trials collected") + kpi(H.months.length, "Months covered") + kpi(H.years.length, "Years covered") + '</div>' +
+      (H.years.length ? '<div class="card"><h3>No paper found, by year of registration</h3>' + bars(H.years, ylabel) + '</div>' : '') +
+      '<h2>By month</h2><div class="tablewrap"><table><thead><tr><th>Month registered</th><th class="num">Trials</th><th class="num">Paper found</th><th class="num">% no paper</th><th class="num">% registered late</th><th class="num">Industry trials</th></tr></thead><tbody>' + mrows + '</tbody></table></div>' +
+      '<p class="muted small" style="margin-top:10px">Download: <a href="api/history.json">api/history.json</a>. Raw records are in the <a href="' + REPO + '/tree/main/data/history">GitHub history folder</a>.</p>';
+  }
+
   // ------------------------------------------------------------ trial table
   function resetTrialFilters() { state.q = ""; state.reg = ""; state.status = ""; state.sponsor = ""; state.tag = ""; state.ec = ""; state.flag = ""; state.page = 0; }
 
@@ -578,6 +593,7 @@
     else if (parts[0] === "ethics") ethics();
     else if (parts[0] === "committee") committee(rest);
     else if (parts[0] === "integrity") integrity();
+    else if (parts[0] === "history") history();
     else if (parts[0] === "trials") trials(qs);
     else if (parts[0] === "trial") trial(rest);
     else if (parts[0] === "data") dataPage();
