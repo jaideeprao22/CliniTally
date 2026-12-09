@@ -1,0 +1,105 @@
+{
+ "n": 917,
+ "events": 755,
+ "cv_auc": 0.56,
+ "summary": "A logistic regression on the 917 trials in this cohort, with 'no paper found' as the outcome. An odds ratio above 1 means the factor goes with a higher chance of no paper, after allowing for the other factors in the table.",
+ "note": "Exploratory. One month of registrations, and 'no paper found' is itself an imperfect measure. Intervals that include 1 are compatible with no association. Five-fold cross-validated AUC: 0.56 (0.5 is chance, 1 is perfect), so these factors alone do not predict well.",
+ "factors": [
+  {
+   "label": "Registry: China (ChiCTR), compared with India (CTRI)",
+   "n": 150,
+   "pct_no_paper": 78.7,
+   "or": 1.0,
+   "lo": 0.59,
+   "hi": 1.7
+  },
+  {
+   "label": "Registry: Japan (UMIN, jRCT), compared with India (CTRI)",
+   "n": 176,
+   "pct_no_paper": 82.4,
+   "or": 0.92,
+   "lo": 0.54,
+   "hi": 1.59
+  },
+  {
+   "label": "Registry: Thailand (TCTR), compared with India (CTRI)",
+   "n": 68,
+   "pct_no_paper": 82.4,
+   "or": 1.11,
+   "lo": 0.52,
+   "hi": 2.34
+  },
+  {
+   "label": "Registry: Iran (IRCT), compared with India (CTRI)",
+   "n": 26,
+   "pct_no_paper": 69.2,
+   "or": 0.64,
+   "lo": 0.25,
+   "hi": 1.65
+  },
+  {
+   "label": "Sponsor: industry, compared with academic, hospital or government",
+   "n": 114,
+   "pct_no_paper": 88.6,
+   "or": 1.88,
+   "lo": 0.97,
+   "hi": 3.64
+  },
+  {
+   "label": "Sponsor: individual or self-funded",
+   "n": 63,
+   "pct_no_paper": 90.5,
+   "or": 2.02,
+   "lo": 0.83,
+   "hi": 4.95
+  },
+  {
+   "label": "Sponsor: other or unclear (often a named investigator)",
+   "n": 110,
+   "pct_no_paper": 84.5,
+   "or": 1.3,
+   "lo": 0.73,
+   "hi": 2.32
+  },
+  {
+   "label": "Sponsor: not stated",
+   "n": 36,
+   "pct_no_paper": 86.1,
+   "or": 1.36,
+   "lo": 0.5,
+   "hi": 3.67
+  },
+  {
+   "label": "Observational study, compared with interventional",
+   "n": 289,
+   "pct_no_paper": 84.1,
+   "or": 1.39,
+   "lo": 0.94,
+   "hi": 2.06
+  },
+  {
+   "label": "Registered after first enrolment",
+   "n": 210,
+   "pct_no_paper": 79.0,
+   "or": 0.91,
+   "lo": 0.56,
+   "hi": 1.47
+  },
+  {
+   "label": "Planned sample size under 60",
+   "n": 346,
+   "pct_no_paper": 87.3,
+   "or": 1.72,
+   "lo": 1.16,
+   "hi": 2.56
+  },
+  {
+   "label": "Traditional or complementary medicine",
+   "n": 72,
+   "pct_no_paper": 90.3,
+   "or": 1.78,
+   "lo": 0.78,
+   "hi": 4.08
+  }
+ ]
+}
