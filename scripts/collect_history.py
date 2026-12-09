@@ -1,8 +1,10 @@
 """Collect CTRI trials by walking registration serial numbers on the WHO ICTRP portal,
 then search Europe PMC for a paper citing each trial ID.
 
-Usage: python scripts/collect_history.py START_SERIAL END_SERIAL YEAR MONTH
-Writes data/history/ctri_<start>_<end>.json
+Usage: python scripts/collect_history.py START_SERIAL END_SERIAL [YEAR MONTH]
+If YEAR and MONTH are left out or 0, the month of the first serial is found automatically.
+Results are saved every 250 serials to data/history/ctri_<start>_<end>.json, so a run
+that is stopped early keeps what it collected.
 """
 import html, json, pathlib, re, sys, time, urllib.parse, urllib.request
 from concurrent.futures import ThreadPoolExecutor
@@ -14,6 +16,7 @@ EPMC = "https://www.ebi.ac.uk/europepmc/webservices/rest/search?"
 UA = {"User-Agent": "CliniTally research tracker (https://github.com/jaideeprao22/CliniTally)"}
 SPAN = re.compile(r'id="(DataList\d+|DataListResults)_ctl(\d+)_(\w+)"[^>]*>(.*?)</(?:span|a)>', re.S)
 HREF = re.compile(r'id="DataList3_ctl01_HyperLink12"[^>]*href="([^"]*)"')
+CHUNK = 250
 
 
 def get(url, timeout=45):
@@ -69,6 +72,26 @@ def next_month(y, m):
     return (y + 1, 1) if m == 12 else (y, m + 1)
 
 
+def lookup(serial, y, m):
+    tid = "CTRI/%d/%02d/%06d" % (y, m, serial)
+    page = get(WHO + urllib.parse.quote(tid, safe=""))
+    rec = parse(page) if page else None
+    return tid, rec
+
+
+def find_month(serial):
+    """Find the registration month of a serial by trying every month, newest first."""
+    for probe in range(serial, serial + 5):
+        y, m = time.gmtime().tm_year, 12
+        while y >= 2007:
+            tid, rec = lookup(probe, y, m)
+            if rec:
+                print("serial", probe, "is", tid, flush=True)
+                return y, m
+            y, m = (y - 1, 12) if m == 1 else (y, m - 1)
+    return None
+
+
 def paper(tid):
     q = urllib.parse.urlencode({"query": '"%s"' % tid, "format": "json", "pageSize": 100, "resultType": "lite"})
     raw = get(EPMC + q)
@@ -80,36 +103,48 @@ def paper(tid):
             "paper_title": (hits[0].get("title") or "")[:160] if hits else "", "pmid": hits[0].get("pmid", "") if hits else ""}
 
 
+def save(out_file, trials):
+    out_file.write_text(json.dumps(trials, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+
+
 def main():
-    start, end, year, month = (int(x) for x in sys.argv[1:5])
+    args = [int(x) for x in sys.argv[1:]] + [0, 0]
+    start, end, year, month = args[:4]
     OUT.mkdir(parents=True, exist_ok=True)
     out_file = OUT / ("ctri_%06d_%06d.json" % (start, end))
-    trials, misses, t0 = {}, 0, time.time()
+    trials = json.loads(out_file.read_text(encoding="utf-8")) if out_file.exists() else {}
+    if not (year and month):
+        found = find_month(start)
+        if not found:
+            print("could not find the month of serial", start, flush=True)
+            return
+        year, month = found
+    misses, t0, pending = 0, time.time(), []
     for serial in range(start, end + 1):
         found = False
-        cands = [(year, month)]
-        for _ in range(2):
-            cands.append(next_month(*cands[-1]))
-        for y, m in cands:
-            tid = "CTRI/%d/%02d/%06d" % (y, m, serial)
-            page = get(WHO + urllib.parse.quote(tid, safe=""))
-            rec = parse(page) if page else None
+        cand = (year, month)
+        for _ in range(3):
+            tid, rec = lookup(serial, *cand)
             if rec:
-                trials[tid] = rec
-                year, month, found = y, m, True
+                if tid not in trials:
+                    trials[tid] = rec
+                    pending.append(tid)
+                year, month, found = cand[0], cand[1], True
                 break
+            cand = next_month(*cand)
         misses = 0 if found else misses + 1
-        if serial % 100 == 0:
+        if (serial - start + 1) % CHUNK == 0 or serial == end or misses >= 60:
+            with ThreadPoolExecutor(6) as ex:
+                for tid, p in zip(pending, ex.map(paper, pending)):
+                    trials[tid]["paper_search"] = p
+            pending = []
+            save(out_file, trials)
             print(serial, len(trials), "%d-%02d" % (year, month), int(time.time() - t0), "s", flush=True)
         if misses >= 60:
             print("stopping: 60 serials in a row with no record", flush=True)
             break
-    with ThreadPoolExecutor(6) as ex:
-        for tid, p in zip(trials, ex.map(paper, list(trials))):
-            trials[tid]["paper_search"] = p
-    out_file.write_text(json.dumps(trials, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     n = len(trials)
-    with_paper = sum(1 for t in trials.values() if t["paper_search"].get("journal_hits"))
+    with_paper = sum(1 for t in trials.values() if t.get("paper_search", {}).get("journal_hits"))
     print("trials", n, "with paper", with_paper, "seconds", int(time.time() - t0))
 
 

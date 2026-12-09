@@ -10,11 +10,13 @@ on:
         description: Last CTRI serial number
         required: true
       year:
-        description: Year of the first serial
-        required: true
+        description: Year of the first serial (leave 0 to find it automatically)
+        required: false
+        default: "0"
       month:
-        description: Month of the first serial
-        required: true
+        description: Month of the first serial (leave 0 to find it automatically)
+        required: false
+        default: "0"
 
 permissions:
   contents: write
@@ -25,19 +27,28 @@ concurrency:
 jobs:
   collect:
     runs-on: ubuntu-latest
-    timeout-minutes: 340
+    timeout-minutes: 350
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
       - name: Collect trials and search for papers
+        timeout-minutes: 320
+        continue-on-error: true
         run: python scripts/collect_history.py ${{ inputs.start }} ${{ inputs.end }} ${{ inputs.year }} ${{ inputs.month }}
-      - name: Commit data
+      - name: Save collected data
+        if: always()
         run: |
           git config user.name "clinitally-bot"
           git config user.email "actions@users.noreply.github.com"
           git add data/history
           git diff --cached --quiet || git commit -m "Add collected registry history ${{ inputs.start }}-${{ inputs.end }}"
-          git pull --rebase -q
-          git push
+          for i in 1 2 3 4 5; do git pull --rebase -q && git push && break; sleep 15; done
+      - name: Rebuild website data from everything collected so far
+        if: always()
+        run: |
+          python scripts/build_site_data.py
+          git add assets api
+          git diff --cached --quiet || git commit -m "Rebuild site data after history batch ${{ inputs.start }}-${{ inputs.end }}"
+          for i in 1 2 3 4 5; do git pull --rebase -X theirs -q && git push && break; sleep 15; done
