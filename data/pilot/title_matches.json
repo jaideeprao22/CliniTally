@@ -1,0 +1,218 @@
+{
+ "CTRI/2020/01/022650": {
+  "author_match": false,
+  "journal": "BMC Womens Health",
+  "pmid": "40254583",
+  "sim": 0.71,
+  "title": "Cervical cancer screening: a comparative study of TruScreen vs. Pap Smear.",
+  "year": "2025"
+ },
+ "CTRI/2020/01/022656": {
+  "author_match": false,
+  "journal": "Cureus",
+  "pmid": "42968982",
+  "sim": 0.67,
+  "title": "Bilateral Erector Spinae Plane Block With 0.375% Ropivacaine and Postoperative Analgesia After Laparoscopic Cholecystectomy: A Prospective, Randomized, Controlled Cohort Study.",
+  "year": "2026"
+ },
+ "CTRI/2020/01/022662": {
+  "author_match": false,
+  "journal": "Inn Med (Heidelb)",
+  "pmid": "42895644",
+  "sim": 0.75,
+  "title": "[Treatment of type 2 diabetes mellitus].",
+  "year": "2026"
+ },
+ "CTRI/2020/01/022666": {
+  "author_match": false,
+  "journal": "J Educ Health Promot",
+  "pmid": "38784256",
+  "sim": 1.0,
+  "title": "Assessment of coping capacity of public health facilities with health emergency situations during an event of flood in Mumbai.",
+  "year": "2024"
+ },
+ "CTRI/2020/01/022727": {
+  "author_match": true,
+  "journal": "Int J Cancer",
+  "pmid": "40913407",
+  "sim": 0.5,
+  "title": "Comparison of iBreastExam with clinical breast examination for early detection of breast cancer in community outreach clinics in Pune, India.",
+  "year": "2026"
+ },
+ "CTRI/2020/01/022731": {
+  "author_match": false,
+  "journal": "J Neurotrauma",
+  "pmid": "42928551",
+  "sim": 0.6,
+  "title": "Epigenetics in Traumatic Brain Injury.",
+  "year": "2026"
+ },
+ "CTRI/2020/01/022870": {
+  "author_match": true,
+  "journal": "J Clin Orthop Trauma",
+  "pmid": "41993910",
+  "sim": 0.43,
+  "title": "Comparison of radiological and functional outcomes between kinematically aligned and contralateral mechanically aligned total knee arthroplasty.",
+  "year": "2026"
+ },
+ "CTRI/2020/01/022900": {
+  "author_match": false,
+  "journal": "Cureus",
+  "pmid": "41728506",
+  "sim": 0.73,
+  "title": "Comparative Evaluation of Intraperitoneal Instillation of Bupivacaine With Magnesium Sulfate Versus Bupivacaine With Dexmedetomidine for Postoperative Relief After Laparoscopic Cholecystectomy.",
+  "year": "2026"
+ },
+ "CTRI/2020/01/022905": {
+  "author_match": true,
+  "journal": "Int J Yoga",
+  "pmid": "41743307",
+  "sim": 0.6,
+  "title": "Development, Validation, and Feasibility of a Yoga-based Module for Medically Unexplained Physical Symptoms.",
+  "year": "2025"
+ },
+ "CTRI/2020/01/022996": {
+  "author_match": true,
+  "journal": "Dermatol Surg",
+  "pmid": "36728066",
+  "sim": 0.88,
+  "title": "Microneedling in Combination With 15% Trichloroacetic Acid Peel Versus 25% Pyruvic Acid Peel in the Treatment of Acne Scars.",
+  "year": "2023"
+ },
+ "CTRI/2020/01/023018": {
+  "author_match": false,
+  "journal": "J Anaesthesiol Clin Pharmacol",
+  "pmid": "39391651",
+  "sim": 0.7,
+  "title": "Comparison of grooved and conventional Macintosh laryngoscope blades for throat pack insertion: A randomized control trial.",
+  "year": "2024"
+ },
+ "CTRI/2020/01/023030": {
+  "author_match": false,
+  "journal": "Acta Neurochir (Wien)",
+  "pmid": "43009617",
+  "sim": 0.62,
+  "title": "Prevalence of obstructive sleep apnea in patients with intracranial aneurysms.",
+  "year": "2026"
+ },
+ "CTRI/2020/01/023039": {
+  "author_match": false,
+  "journal": "",
+  "pmid": "32809362",
+  "sim": 0.67,
+  "title": "Transversus Abdominis Plane Block (TAP Block)",
+  "year": "2026"
+ },
+ "CTRI/2020/01/023088": {
+  "author_match": true,
+  "journal": "Pediatr Blood Cancer",
+  "pmid": "42527374",
+  "sim": 0.57,
+  "title": "Treatment and Outcome of Children With Neuroblastoma in India: Report From the InPOG-NB-18-01 India Neuroblastoma Registration Study.",
+  "year": "2026"
+ },
+ "ChiCTR2000028751": {
+  "author_match": false,
+  "journal": "Bioinformation",
+  "pmid": "41907888",
+  "sim": 0.75,
+  "title": "MSH6 and PMS2 expression in colorectal carcinoma.",
+  "year": "2025"
+ },
+ "ChiCTR2000028819": {
+  "author_match": false,
+  "journal": "J Urol",
+  "pmid": "41790980",
+  "sim": 0.6,
+  "title": "Benign Prostatic Hyperplasia.",
+  "year": "2026"
+ },
+ "ChiCTR2000028970": {
+  "author_match": false,
+  "journal": "Front Bioeng Biotechnol",
+  "pmid": "40861850",
+  "sim": 0.64,
+  "title": "Effects of acupuncture combined with strength training and whole-body vibration training on patients with chronic ankle instability: a randomised controlled trial.",
+  "year": "2025"
+ },
+ "ChiCTR2000028974": {
+  "author_match": true,
+  "journal": "Chin Med J (Engl)",
+  "pmid": "36939235",
+  "sim": 0.57,
+  "title": "Combination of gemcitabine, pegaspargase, etoposide, and dexamethasone (GPED) in treatment of advanced extranodal NK/T-cell lymphoma.",
+  "year": "2023"
+ },
+ "ChiCTR2000029102": {
+  "author_match": false,
+  "journal": "Front Immunol",
+  "pmid": "42220528",
+  "sim": 0.71,
+  "title": "Editorial: Role of gamma delta T cells in cancer immunotherapy.",
+  "year": "2026"
+ },
+ "ChiCTR2000029235": {
+  "author_match": false,
+  "journal": "Pacing Clin Electrophysiol",
+  "pmid": "42059283",
+  "sim": 0.67,
+  "title": "Ethanol Infusion in the Vein of Marshall as an Adjunct to Catheter Ablation in Persistent Atrial Fibrillation.",
+  "year": "2026"
+ },
+ "ChiCTR2000029317": {
+  "author_match": false,
+  "journal": "Trends Immunol",
+  "pmid": "42595581",
+  "sim": 0.75,
+  "title": "NK cells in breast cancer.",
+  "year": "2026"
+ },
+ "ChiCTR2000029393": {
+  "author_match": false,
+  "journal": "Front Immunol",
+  "pmid": "41425564",
+  "sim": 0.6,
+  "title": "Azacitidine as maintenance therapy in pediatric &lt;i&gt;de novo&lt;/i&gt; acute myeloid leukemia.",
+  "year": "2025"
+ },
+ "IRCT20191221045840N1": {
+  "author_match": true,
+  "journal": "Galen Med J",
+  "pmid": "42038872",
+  "sim": 0.67,
+  "title": "Preoperative Intravenous Desmopressin and Perioperative Blood Loss in Patients Undergoing Major Spine Surgery : Preoperative Intravenous Desmopressin and Perioperative Blood Loss in Spine Surgery Pati",
+  "year": "2025"
+ },
+ "TCTR20200116002": {
+  "author_match": false,
+  "journal": "Neurocrit Care",
+  "pmid": "41951948",
+  "sim": 0.67,
+  "title": "Feasibility of Endoscopic Surgery Versus Craniotomy for Large Spontaneous Intracerebral Hemorrhage.",
+  "year": "2026"
+ },
+ "TCTR20200129003": {
+  "author_match": false,
+  "journal": "Am J Perinatol",
+  "pmid": "41468908",
+  "sim": 0.71,
+  "title": "Utility of Serial Cranial Ultrasound in Preterm Infants.",
+  "year": "2026"
+ },
+ "UMIN000039063": {
+  "author_match": false,
+  "journal": "Dig Endosc",
+  "pmid": "42261183",
+  "sim": 0.6,
+  "title": "Endoscopic Diagnosis and Treatment for Superficial Non-Ampullary Duodenal Epithelial Tumors.",
+  "year": "2026"
+ },
+ "UMIN000039129": {
+  "author_match": false,
+  "journal": "BMJ Open Diabetes Res Care",
+  "pmid": "42091203",
+  "sim": 0.62,
+  "title": "Acylcarnitines and prediction of renal function decline in type 2 diabetes.",
+  "year": "2026"
+ }
+}
