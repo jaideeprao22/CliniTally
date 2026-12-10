@@ -351,18 +351,39 @@
   }
 
   // ------------------------------------------------------------ history
+  var hreg = "";
   function history() {
     var H = D.history;
-    var ylabel = function (r) { return esc(r.year) + '<small>' + fmt(r.n) + ' trials · ' + r.months + ' month' + (r.months > 1 ? 's' : '') + '</small>'; };
-    var mrows = H.months.slice().reverse().map(function (r) {
-      return '<tr><td>' + esc(r.month) + '</td><td class="num">' + fmt(r.n) + '</td><td class="num">' + fmt(r.with_paper) + '</td><td class="num"><b>' + r.pct_no_paper + '%</b>' + pctBar(r.pct_no_paper) + '</td><td class="num">' + (r.pct_late == null ? '—' : r.pct_late + '%') + '</td><td class="num">' + fmt(r.industry) + '</td></tr>';
-    }).join("");
-    app.innerHTML = '<h1>Registry history</h1><p class="lede">India\'s CTRI, month by month: how many trials registered each month have a paper that cites the registry ID, and how many were registered after enrolment began.</p>' +
-      '<div class="note">This history is being collected in batches, so months fill in over time. ' + fmt(H.n) + ' trials so far. Newer months have had less time to publish, so their share with no paper will be higher for that reason alone. Figures are not yet hand-checked.</div>' +
-      '<div class="grid kpis">' + kpi(fmt(H.n), "CTRI trials collected") + kpi(H.months.length, "Months covered") + kpi(H.years.length, "Years covered") + '</div>' +
-      (H.years.length ? '<div class="card"><h3>No paper found, by year of registration</h3>' + bars(H.years, ylabel) + '</div>' : '') +
-      '<h2>By month</h2><div class="tablewrap"><table><thead><tr><th>Month registered</th><th class="num">Trials</th><th class="num">Paper found</th><th class="num">% no paper</th><th class="num">% registered late</th><th class="num">Industry trials</th></tr></thead><tbody>' + mrows + '</tbody></table></div>' +
+    var regs = H.regs || [];
+    var yearsAll = [];
+    H.years.forEach(function (r) { if (yearsAll.indexOf(r.year) < 0) yearsAll.push(r.year); });
+    yearsAll.sort();
+    var cell = function (code, year, key) {
+      var r = H.years.filter(function (x) { return x.reg === code && x.year === year; })[0];
+      if (!r) return '<td class="num muted">—</td>';
+      var v = r[key];
+      return '<td class="num">' + (v == null ? '—' : '<b>' + v + '%</b>') + '<div class="muted small">' + fmt(r.n) + '</div></td>';
+    };
+    var pivot = function (key) {
+      return '<div class="tablewrap"><table><thead><tr><th>Year registered</th>' + regs.map(function (g) { return '<th class="num">' + esc(g.code) + '<div class="small">' + esc(g.country) + '</div></th>'; }).join("") + '</tr></thead><tbody>' +
+        yearsAll.map(function (y) { return '<tr><td><b>' + y + '</b></td>' + regs.map(function (g) { return cell(g.code, y, key); }).join("") + '</tr>'; }).join("") + '</tbody></table></div>';
+    };
+    if (!hreg || !regs.some(function (g) { return g.code === hreg; })) hreg = regs.length ? regs[0].code : "";
+    app.innerHTML = '<h1>Registry history</h1><p class="lede">Year by year across Asian registries: how many registered trials have a paper that cites the registry ID, and how many were registered after enrolment began.</p>' +
+      '<div class="note">This history is collected in batches, so years and registries fill in over time. ' + fmt(H.n) + ' trials so far. Newer years have had less time to publish, so their share with no paper is higher for that reason alone. Figures are not yet hand-checked. China is covered from 2018, when its registry moved to its current numbering.</div>' +
+      '<div class="grid kpis">' + kpi(fmt(H.n), "Trials collected") + regs.map(function (g) { return kpi(fmt(g.n), esc(g.code) + " · " + esc(g.country)); }).join("") + '</div>' +
+      '<h2>No paper found</h2><p class="muted small">Share of trials with no journal paper citing the registry ID. The small number is the count of trials.</p>' + pivot("pct_no_paper") +
+      '<h2>Registered after enrolment began</h2><p class="muted small">Share of trials whose registration date is later than the date of first enrolment.</p>' + pivot("pct_late") +
+      '<h2>By month</h2><div class="filters"><select id="hreg">' + regs.map(function (g) { return '<option value="' + esc(g.code) + '">' + esc(g.code) + ' (' + esc(g.country) + ')</option>'; }).join("") + '</select></div><div id="hrows"></div>' +
       '<p class="muted small" style="margin-top:10px">Download: <a href="api/history.json">api/history.json</a>. Raw records are in the <a href="' + REPO + '/tree/main/data/history">GitHub history folder</a>.</p>';
+    var draw = function () {
+      var rows = H.months.filter(function (r) { return r.reg === hreg; }).reverse().map(function (r) {
+        return '<tr><td>' + esc(r.month) + '</td><td class="num">' + fmt(r.n) + '</td><td class="num">' + fmt(r.with_paper) + '</td><td class="num"><b>' + r.pct_no_paper + '%</b>' + pctBar(r.pct_no_paper) + '</td><td class="num">' + (r.pct_late == null ? '—' : r.pct_late + '%') + '</td><td class="num">' + fmt(r.industry) + '</td></tr>';
+      }).join("");
+      document.getElementById("hrows").innerHTML = '<div class="tablewrap"><table><thead><tr><th>Month registered</th><th class="num">Trials</th><th class="num">Paper found</th><th class="num">% no paper</th><th class="num">% registered late</th><th class="num">Industry trials</th></tr></thead><tbody>' + rows + '</tbody></table></div>';
+    };
+    var sel = document.getElementById("hreg");
+    if (sel) { sel.value = hreg; sel.addEventListener("change", function (e) { hreg = e.target.value; draw(); }); draw(); }
   }
 
   // ------------------------------------------------------------ trial table
