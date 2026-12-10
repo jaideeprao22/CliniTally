@@ -392,48 +392,53 @@ for k, ts in ec_groups.items():
 ec_list.sort(key=lambda r: (-r["n"], r["name"]))
 
 # ------------------------------------------------------------------ registry history (collected month by month)
+HISTORY_REGS = {"ctri": ("CTRI", "India"), "chictr": ("ChiCTR", "China"), "umin": ("UMIN", "Japan"),
+                "kct": ("CRiS", "Korea"), "tctr": ("TCTR", "Thailand")}
+
+
 def history_rows():
-    months = {}
-    for f in sorted((ROOT / "data" / "history").glob("ctri_*.json")):
+    months, seen = {}, set()
+
+    def add(reg, month, paper_found, rd, ed, sponsor):
+        row = months.setdefault((reg, month), {"month": month, "reg": reg, "n": 0, "with_paper": 0, "dated": 0, "late": 0,
+                                               "industry": 0, "industry_paper": 0})
+        row["n"] += 1
+        row["with_paper"] += int(paper_found)
+        if rd and ed:
+            row["dated"] += 1
+            row["late"] += int(rd > ed)
+        if sponsor_type(clean_sponsor(sponsor)) == "Industry":
+            row["industry"] += 1
+            row["industry_paper"] += int(paper_found)
+
+    for f in sorted((ROOT / "data" / "history").glob("*.json")):
+        reg = HISTORY_REGS.get(f.name.split("_")[0], (f.name.split("_")[0].upper(), ""))[0]
         for tid, rec in json.loads(f.read_text(encoding="utf-8")).items():
-            m = re.match(r"CTRI/(\d{4})/(\d{2})/", tid)
-            if not m:
-                continue
             ps = rec.get("paper_search", {})
-            if "journal_hits" not in ps:
+            if "journal_hits" not in ps or tid in seen:
                 continue
-            key = "%s-%s" % m.groups()
-            row = months.setdefault(key, {"month": key, "reg": "CTRI", "n": 0, "with_paper": 0, "dated": 0, "late": 0,
-                                          "industry": 0, "industry_paper": 0})
-            row["n"] += 1
-            row["with_paper"] += int(ps["journal_hits"] > 0)
+            seen.add(tid)
             rd, ed = parse_date(rec.get("reg_date")), parse_date(rec.get("enrol_date"))
-            if rd and ed:
-                row["dated"] += 1
-                row["late"] += int(rd > ed)
-            if sponsor_type(clean_sponsor(rec.get("sponsor", ""))) == "Industry":
-                row["industry"] += 1
-                row["industry_paper"] += int(ps["journal_hits"] > 0)
-    jan = [t for t in trials if t["reg"] == "CTRI"]
-    if jan and "2020-01" not in months:
-        months["2020-01"] = {"month": "2020-01", "reg": "CTRI", "n": len(jan), "with_paper": sum(t["paper"] for t in jan),
-                             "dated": sum(1 for t in jan if t["late_days"] is not None), "late": sum(1 for t in jan if t["late"]),
-                             "industry": sum(1 for t in jan if t["sponsor_type"] == "Industry"),
-                             "industry_paper": sum(1 for t in jan if t["sponsor_type"] == "Industry" and t["paper"])}
-    rows = sorted(months.values(), key=lambda r: r["month"])
-    for r in rows:
-        r["pct_no_paper"] = round(100 * (r["n"] - r["with_paper"]) / r["n"], 1)
-        r["pct_late"] = round(100 * r["late"] / r["dated"], 1) if r["dated"] else None
+            m = re.match(r"CTRI/(\d{4})/(\d{2})/", tid)
+            month = "%s-%s" % m.groups() if m else (rd.strftime("%Y-%m") if rd else None)
+            if month:
+                add(reg, month, ps["journal_hits"] > 0, rd, ed, rec.get("sponsor", ""))
+    if ("CTRI", "2020-01") not in months:
+        for t in trials:
+            if t["reg"] == "CTRI":
+                add("CTRI", "2020-01", t["paper"], parse_date(t["reg_date"]), parse_date(t["enrol_date"]), t["sponsor"])
+    rows = sorted(months.values(), key=lambda r: (r["reg"], r["month"]))
     years = {}
     for r in rows:
-        y = years.setdefault(r["month"][:4], {"year": r["month"][:4], "reg": "CTRI", "n": 0, "with_paper": 0, "dated": 0, "late": 0, "months": 0})
+        y = years.setdefault((r["reg"], r["month"][:4]), {"year": r["month"][:4], "reg": r["reg"], "n": 0, "with_paper": 0,
+                                                          "dated": 0, "late": 0, "months": 0})
         for k in ("n", "with_paper", "dated", "late"):
             y[k] += r[k]
         y["months"] += 1
-    ylist = sorted(years.values(), key=lambda r: r["year"])
-    for y in ylist:
-        y["pct_no_paper"] = round(100 * (y["n"] - y["with_paper"]) / y["n"], 1)
-        y["pct_late"] = round(100 * y["late"] / y["dated"], 1) if y["dated"] else None
+    ylist = sorted(years.values(), key=lambda r: (r["reg"], r["year"]))
+    for r in rows + ylist:
+        r["pct_no_paper"] = round(100 * (r["n"] - r["with_paper"]) / r["n"], 1)
+        r["pct_late"] = round(100 * r["late"] / r["dated"], 1) if r["dated"] else None
     return rows, ylist
 
 
@@ -476,7 +481,9 @@ out = {
     "newly_found": newly,
     "risk_model": load_json(ROOT / "data" / "analysis" / "risk_factors.json", None),
     "history": {"months": history_months, "years": history_years,
-                "n": sum(r["n"] for r in history_months)},
+                "n": sum(r["n"] for r in history_months),
+                "regs": [{"code": c, "country": HISTORY_REGS[k][1], "n": sum(r["n"] for r in history_years if r["reg"] == c)}
+                         for k, (c, _) in HISTORY_REGS.items() if any(r["reg"] == c for r in history_years)]},
     "trials": trials,
 }
 (ROOT / "assets").mkdir(exist_ok=True)
