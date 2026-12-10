@@ -153,7 +153,7 @@ def parse_date(s):
         dt = datetime.date(y, mo, d)
     except ValueError:
         return None
-    return dt if 1990 <= dt.year <= TODAY.year + 6 else None
+    return dt if 1991 <= dt.year <= TODAY.year + 6 else None  # 1990-01-01 is a registry placeholder for a missing date
 
 
 def add_months(dt, months):
