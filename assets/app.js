@@ -3,7 +3,7 @@
   var D = null;
   var app = document.getElementById("app");
   var REPO = "https://github.com/jaideeprao22/CliniTally";
-  var SITE = "https://clinitally.vercel.app";
+  var SITE = "https://clinitally.jaideeprao.com";
   var TRAD = "Traditional and complementary medicine";
   var state = { q: "", reg: "", status: "", sponsor: "", tag: "", ec: "", flag: "", page: 0, sort: "id", dir: 1 };
   var sstate = { q: "", type: "", min: 1, sort: "n", dir: -1, page: 0 };
