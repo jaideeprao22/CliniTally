@@ -48,6 +48,20 @@
     return f;
   }
   function pctBar(pct) { return '<div class="mini"><div style="width:' + pct + '%"></div></div>'; }
+  function liveStatus() {
+    var c = D.paper_check || {};
+    var found = fmt(c.new_papers_total || 0) + ' new paper' + (c.new_papers_total === 1 ? '' : 's') + ' found since collection' +
+      (c.new_papers_last_7_days ? ' (' + fmt(c.new_papers_last_7_days) + ' this week)' : '') + '.';
+    if (c.last_full_check) {
+      return '<span class="live">Live</span> Every Monday, every trial with no paper found is searched again in Europe PMC. Last full re-check finished ' +
+        esc(c.last_full_check) + (c.in_progress ? '; the next pass is under way' : '') + '. ' + found;
+    }
+    if (c.in_progress) {
+      return '<span class="live">Live</span> Every Monday, every trial with no paper found is searched again in Europe PMC. The first full pass is under way. ' + found;
+    }
+    return 'Every Monday, every trial with no paper found is searched again in Europe PMC. The first weekly re-check is due on the coming Monday.';
+  }
+
   function kpi(v, l, hl) { return '<div class="card kpi' + (hl ? " hl" : "") + '"><div class="v">' + v + '</div><div class="l">' + l + '</div></div>'; }
   function hasFlag(t, f) {
     if (f === "late") return t.late;
@@ -370,7 +384,8 @@
     };
     if (!hreg || !regs.some(function (g) { return g.code === hreg; })) hreg = regs.length ? regs[0].code : "";
     app.innerHTML = '<h1>Registry history</h1><p class="lede">Year by year across Asian registries: how many registered trials have a paper that cites the registry ID, and how many were registered after enrolment began.</p>' +
-      '<div class="note">This history is collected in batches, so years and registries fill in over time. ' + fmt(H.n) + ' trials so far. Newer years have had less time to publish, so their share with no paper is higher for that reason alone. Figures are not yet hand-checked. China is covered from 2018, when its registry moved to its current numbering.</div>' +
+      '<div class="note">' + liveStatus() + '</div>' +
+      '<div class="note">' + fmt(H.n) + ' trials: every trial ID registered from 2015 to 2022 in CTRI (India), UMIN-CTR (Japan), CRiS (Korea) and TCTR (Thailand), and from 2018 to 2022 in ChiCTR (China), the year it moved to its current numbering. Rows for 2014 and 2023 are part-years at the edges of the collection. Newer years have had less time to publish, so their share with no paper is higher for that reason alone. Figures are not yet hand-checked.</div>' +
       '<div class="grid kpis">' + kpi(fmt(H.n), "Trials collected") + regs.map(function (g) { return kpi(fmt(g.n), esc(g.code) + " · " + esc(g.country)); }).join("") + '</div>' +
       '<h2>No paper found</h2><p class="muted small">Share of trials with no journal paper citing the registry ID. The small number is the count of trials.</p>' + pivot("pct_no_paper") +
       '<h2>Registered after enrolment began</h2><p class="muted small">Share of trials whose registration date is later than the date of first enrolment.</p>' + pivot("pct_late") +
@@ -535,17 +550,19 @@
   // ------------------------------------------------------------ data, report, method, about
   function dataPage() {
     var files = [["api/summary.json", "Headline totals"], ["api/registries.json", "Per-registry results, late registration and quality scores"], ["api/sponsors.json", "Per-sponsor results"],
-      ["api/conditions.json", "Per health area results"], ["api/ethics_committees.json", "Per ethics committee results"], ["api/trials.json", "Every trial with all fields"], ["api/trials.csv", "Every trial, spreadsheet format"]];
-    var newly = D.newly_found.length ? '<div class="tablewrap"><table><thead><tr><th>Found on</th><th>Trial</th><th>Paper</th></tr></thead><tbody>' + D.newly_found.map(function (n) {
-      return '<tr><td>' + esc(n.found_on) + '</td><td><a href="#/trial/' + encodeURIComponent(n.id) + '">' + esc(n.id) + '</a></td><td>' + esc(n.paper_title) + '</td></tr>';
-    }).join("") + '</tbody></table></div>' : '<p class="muted">No new papers have been found since the first search. The search is repeated weekly.</p>';
+      ["api/conditions.json", "Per health area results"], ["api/ethics_committees.json", "Per ethics committee results"], ["api/trials.json", "Every trial with all fields"], ["api/trials.csv", "Every trial, spreadsheet format"],
+      ["api/history.json", "Registry history by registry, year and month"], ["api/new_papers.json", "Papers found by the weekly re-check, with the date found"]];
+    var newly = D.newly_found.length ? '<div class="tablewrap"><table><thead><tr><th>Found on</th><th>Trial</th><th>Paper</th><th class="num">Published</th></tr></thead><tbody>' + D.newly_found.map(function (n) {
+      var link = n.in_pilot ? '#/trial/' + encodeURIComponent(n.id) : 'https://europepmc.org/search?query=' + encodeURIComponent('"' + n.id.replace("JPRN-", "") + '"');
+      return '<tr><td>' + esc(n.found_on) + '</td><td><a href="' + link + '"' + (n.in_pilot ? '' : ' target="_blank" rel="noopener"') + '>' + esc(n.id) + '</a></td><td>' + esc(n.paper_title) + '</td><td class="num">' + esc(n.first_year || "") + '</td></tr>';
+    }).join("") + '</tbody></table></div><p class="muted small">The 100 most recent finds. Full list: <a href="api/new_papers.json">api/new_papers.json</a>.</p>' : '<p class="muted">The weekly re-check has found no new papers yet.</p>';
     app.innerHTML = '<h1>Data and API</h1><p class="lede">Everything on this site is open. Use it in your own research, audits or reporting.</p>' +
       '<h2>Download or call the data</h2><div class="tablewrap"><table><thead><tr><th>File</th><th>What it holds</th></tr></thead><tbody>' + files.map(function (f) {
         return '<tr><td><a href="' + f[0] + '"><code>' + SITE + '/' + f[0] + '</code></a></td><td>' + f[1] + '</td></tr>';
       }).join("") + '</tbody></table></div>' +
       '<p class="muted small" style="margin-top:10px">These are plain files with stable addresses, updated whenever the site data is rebuilt. No key or sign-up is needed. Raw search files are in the <a href="' + REPO + '/tree/main/data">GitHub data folder</a>.</p>' +
-      '<h2>Newly found papers</h2>' + newly +
-      '<h2>Cite</h2><div class="card"><p>Rao M., Jaideep. CliniTally: clinical trial results across Asian registries (pilot, January 2020 cohort). ' + SITE + '</p><p class="muted small">Licence: MIT. A Zenodo DOI will be added at the first full release.</p></div>';
+      '<h2>Newly found papers</h2><div class="note">' + liveStatus() + '</div>' + newly +
+      '<h2>Cite</h2><div class="card"><p>Rao M., Jaideep. CliniTally: clinical trial results across Asian registries. ' + SITE + '</p><p class="muted small">Licence: MIT. A Zenodo DOI will be added at the first full release.</p></div>';
   }
 
   function report() {
@@ -573,13 +590,16 @@
       '<div class="card"><h3>6. Reporting due date</h3><p>24 months after the recorded completion date. Where no completion date is recorded, 36 months after the later of first enrolment and registration.</p></div>' +
       '<div class="card"><h3>7. Group by sponsor, health area and ethics committee</h3><p>Names are merged when they match after removing case, punctuation and filler words. Sponsor type and health area are assigned from keywords.</p></div>' +
       '<div class="card"><h3>8. Hand-check (in progress)</h3><p>A random sample of "no paper found" trials per registry will be checked by hand. The share found this way becomes the published miss rate.</p></div>' +
+      '<div class="card"><h3>9. Registry history</h3><p>Every trial ID in CTRI, UMIN-CTR, CRiS and TCTR registered from 2015 to 2022, and in ChiCTR from 2018 to 2022, was read in number order from its WHO ICTRP record, and each ID was searched as an exact phrase in Europe PMC.</p></div>' +
+      '<div class="card"><h3>10. Weekly re-check</h3><p>Every Monday, every trial with no paper found is searched again in Europe PMC, about 25 IDs per query. A query with a journal hit is split in half until the trial is found. Each new find is listed with the date it was found, and the counts update the same day.</p></div>' +
       '</div><h2>Known limits</h2><ul>' +
       '<li>Papers that never print the registry ID are missed unless caught by the title search.</li>' +
       '<li>Chinese- and Japanese-language journals are only partly indexed in Europe PMC.</li>' +
       '<li>The WHO copy of a record can be older than the national registry. CTRI records in the WHO copy were last refreshed in 2021.</li>' +
       '<li>Some January 2020 trials may still be running.</li>' +
       '<li>Sponsor, health area and ethics committee groupings are automatic and can split or merge names wrongly.</li>' +
-      '<li>ChiCTR, UMIN and IRCT figures come from random samples; Korea (CRiS) is not yet included.</li></ul>' +
+      '<li>In the January 2020 pilot, ChiCTR, UMIN and IRCT figures come from random samples, and Korea (CRiS) is covered in the Registry history only.</li>' +
+      '<li>jRCT (Japan), IRCT (Iran) and ChiCTR trials registered before 2018 are outside the Registry history.</li></ul>' +
       '<p><a href="' + REPO + '/blob/main/docs/pilot-method-jan2020.md">Method note on GitHub</a></p>';
   }
 
@@ -626,7 +646,8 @@
 
   fetch("assets/data.json").then(function (r) { return r.json(); }).then(function (d) {
     D = d;
-    document.getElementById("gen").textContent = "Data updated " + d.generated;
+    var pc = d.paper_check || {};
+    document.getElementById("gen").textContent = "Data updated " + d.generated + (pc.last_full_check ? " · Papers re-checked weekly, last full check " + pc.last_full_check : " · Papers re-checked weekly");
     window.addEventListener("hashchange", route);
     route();
   }).catch(function () { app.innerHTML = '<p>Could not load data.</p>'; });

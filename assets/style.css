@@ -89,3 +89,5 @@ ul{margin:0 0 12px 20px;padding:0}
   .card,table{border-color:#bbb}
   a{color:inherit;text-decoration:none}
 }
+
+.live{display:inline-block;background:#0f7b3f;color:#fff;font-size:12px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;border-radius:999px;padding:2px 9px;margin-right:6px;vertical-align:1px}
