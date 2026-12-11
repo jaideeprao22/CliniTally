@@ -1,13 +1,16 @@
 {
   "title": "CliniTally: Asia's first live tracker of unreported clinical trial results",
   "upload_type": "software",
-  "license": "MIT",
+  "access_right": "open",
+  "license": "mit",
+  "language": "eng",
   "creators": [
     {
       "name": "Rao M., Jaideep",
       "orcid": "0009-0003-7421-8280"
     }
   ],
+  "description": "CliniTally is Asia's first live tracker of unreported clinical trial results. It follows 128,589 trials: every trial ID registered from 2015 to 2022 in CTRI (India), UMIN-CTR (Japan), CRiS (Korea) and TCTR (Thailand), and from 2018 to 2022 in ChiCTR (China). Every week, each trial with no paper found is searched again in Europe PMC for a journal paper that cites its registry ID. Searches made in December 2026 in English, Chinese, Japanese and Korean, and on GitHub, found no other open tracker of result reporting across Asian trial registries that is updated on a schedule. This record holds the data, method and website code. Live site: https://clinitally.jaideeprao.com",
   "keywords": [
     "clinical trials",
     "unreported trials",
@@ -23,5 +26,16 @@
     "CRiS",
     "TCTR"
   ],
-  "description": "CliniTally is Asia's first live tracker of unreported clinical trial results. It follows 128,589 trials: every trial ID registered from 2015 to 2022 in CTRI (India), UMIN-CTR (Japan), CRiS (Korea) and TCTR (Thailand), and from 2018 to 2022 in ChiCTR (China). Every week, each trial with no paper found is searched again in Europe PMC for a journal paper that cites its registry ID. Searches made in December 2026 in English, Chinese, Japanese and Korean, and on GitHub, found no other open tracker of result reporting across Asian trial registries that is updated on a schedule. This record holds the data, method and website code. Live site: https://clinitally.jaideeprao.com"
+  "related_identifiers": [
+    {
+      "identifier": "https://clinitally.jaideeprao.com",
+      "relation": "isDocumentedBy",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://github.com/jaideeprao22/CliniTally",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
 }
