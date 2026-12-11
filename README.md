@@ -16,7 +16,7 @@ The site shows results by registry, sponsor, health area and ethics committee, f
 
 ## Website
 
-Live site: https://clinitally.vercel.app
+Live site: https://clinitally.jaideeprao.com
 
 The site is static: `index.html` plus the `assets/` folder. It reads `assets/data.json`.
 
