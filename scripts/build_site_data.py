@@ -411,18 +411,24 @@ def history_rows():
             row["industry"] += 1
             row["industry_paper"] += int(paper_found)
 
+    # one row per trial: overlapping batches can hold the same trial, so keep the first record
+    # and count a paper if any batch, or a later weekly re-check, found one
+    records, hits = {}, {}
     for f in sorted((ROOT / "data" / "history").glob("*.json")):
         reg = HISTORY_REGS.get(f.name.split("_")[0], (f.name.split("_")[0].upper(), ""))[0]
         for tid, rec in json.loads(f.read_text(encoding="utf-8")).items():
             ps = rec.get("paper_search", {})
-            if "journal_hits" not in ps or tid in seen:
+            if "journal_hits" not in ps:
                 continue
-            seen.add(tid)
-            rd, ed = parse_date(rec.get("reg_date")), parse_date(rec.get("enrol_date"))
-            m = re.match(r"CTRI/(\d{4})/(\d{2})/", tid)
-            month = "%s-%s" % m.groups() if m else (rd.strftime("%Y-%m") if rd else None)
-            if month:
-                add(reg, month, ps["journal_hits"] > 0, rd, ed, rec.get("sponsor", ""))
+            records.setdefault(tid, (reg, rec))
+            hits[tid] = max(ps["journal_hits"], hits.get(tid, 0))
+    for tid, (reg, rec) in records.items():
+        seen.add(tid)
+        rd, ed = parse_date(rec.get("reg_date")), parse_date(rec.get("enrol_date"))
+        m = re.match(r"CTRI/(\d{4})/(\d{2})/", tid)
+        month = "%s-%s" % m.groups() if m else (rd.strftime("%Y-%m") if rd else None)
+        if month:
+            add(reg, month, hits[tid] > 0 or tid in updates, rd, ed, rec.get("sponsor", ""))
     if ("CTRI", "2020-01") not in months:
         for t in trials:
             if t["reg"] == "CTRI":
@@ -450,8 +456,22 @@ p_all = sum(t["paper"] for t in trials)
 dated_all = [t for t in trials if t["late_days"] is not None]
 targets = [t["target"] for t in trials if t["target"] and not t["paper"] and not t["registry_results"]]
 biggest = max((t for t in trials if t["target"] and not t["paper"] and not t["registry_results"]), key=lambda t: t["target"], default=None)
-newly = sorted([{"id": t["id"], "found_on": t["found_on"], "paper_title": t["paper_title"]} for t in trials if t.get("found_on")],
-               key=lambda x: x["found_on"], reverse=True)
+pilot_ids = {t["id"] for t in trials}
+newly_all = sorted([{"id": tid, "found_on": up.get("found_on", ""), "paper_title": up.get("paper_title", ""),
+                     "first_year": up.get("first_year"), "pmid": up.get("pmid", ""), "in_pilot": tid in pilot_ids}
+                    for tid, up in updates.items()], key=lambda x: (x["found_on"], x["id"]), reverse=True)
+newly = newly_all[:100]
+check_state = load_json(ROOT / "data" / "paper_check_state.json", {})
+paper_check = {
+    "schedule": "Every Monday",
+    "last_full_check": check_state.get("last_full_check"),
+    "last_run": check_state.get("last_run"),
+    "in_progress": bool(check_state.get("cursor")),
+    "still_no_paper": check_state.get("still_no_paper"),
+    "new_papers_total": len(updates),
+    "new_papers_last_7_days": sum(1 for x in newly_all if x["found_on"] and
+                                  (TODAY - datetime.date.fromisoformat(x["found_on"])).days <= 7),
+}
 out = {
     "generated": TODAY.isoformat(),
     "cohort": "Trials registered in January 2020",
@@ -479,6 +499,7 @@ out = {
     "traditional": trad_row,
     "ethics": ec_list,
     "newly_found": newly,
+    "paper_check": paper_check,
     "risk_model": load_json(ROOT / "data" / "analysis" / "risk_factors.json", None),
     "history": {"months": history_months, "years": history_years,
                 "n": sum(r["n"] for r in history_months),
@@ -498,7 +519,9 @@ def dump(name, obj):
     (API / name).write_text(json.dumps(obj, separators=(",", ":"), ensure_ascii=False), encoding="utf-8")
 
 
-dump("summary.json", {"generated": out["generated"], "cohort": out["cohort"], "totals": out["totals"]})
+dump("summary.json", {"generated": out["generated"], "cohort": out["cohort"], "totals": out["totals"],
+                      "history_trials": out["history"]["n"], "paper_check": paper_check})
+dump("new_papers.json", {"paper_check": paper_check, "found": newly_all})
 dump("registries.json", regs)
 dump("sponsors.json", sponsor_list)
 dump("conditions.json", cond_list + [trad_row])
