@@ -2,6 +2,8 @@
 
 **Asia's first live tracker of unreported clinical trial results.**
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25099724.svg)](https://doi.org/10.5281/zenodo.25099724)
+
 CliniTally follows 128,589 trials registered in five Asian registries and searches the literature every week for a journal paper that cites each trial's registry ID.
 
 Searches made in December 2026 in English, Chinese, Japanese and Korean, and on GitHub, found no other open tracker of result reporting across Asian trial registries that is updated on a schedule.

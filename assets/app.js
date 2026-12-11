@@ -572,7 +572,7 @@
       }).join("") + '</tbody></table></div>' +
       '<p class="muted small" style="margin-top:10px">These are plain files with stable addresses, updated whenever the site data is rebuilt. No key or sign-up is needed. Raw search files are in the <a href="' + REPO + '/tree/main/data">GitHub data folder</a>.</p>' +
       '<h2>Newly found papers</h2><div class="note">' + liveStatus() + '</div>' + newly +
-      '<h2>Cite</h2><div class="card"><p>Rao M., Jaideep. CliniTally: Asia\'s first live tracker of unreported clinical trial results. ' + SITE + '</p><p class="muted small">Licence: MIT. A Zenodo DOI will be added at the first full release.</p></div>';
+      '<h2>Cite</h2><div class="card"><p>Rao M., Jaideep. CliniTally: Asia\'s first live tracker of unreported clinical trial results. Zenodo. <a href="https://doi.org/10.5281/zenodo.25099724">https://doi.org/10.5281/zenodo.25099724</a></p><p class="muted small">Licence: MIT. A Zenodo DOI will be added at the first full release.</p></div>';
   }
 
   function report() {
