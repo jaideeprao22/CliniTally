@@ -1,0 +1,26 @@
+{
+ "cycle_started": "2026-12-11",
+ "cursor": "",
+ "last_full_check": "2026-12-11",
+ "last_run": {
+  "date": "2026-12-11",
+  "trials_checked": 102670,
+  "new_papers": 3,
+  "minutes": 194.4,
+  "finished_cycle": true,
+  "stopped": "",
+  "error": ""
+ },
+ "runs": [
+  {
+   "date": "2026-12-11",
+   "trials_checked": 102670,
+   "new_papers": 3,
+   "minutes": 194.4,
+   "finished_cycle": true,
+   "stopped": "",
+   "error": ""
+  }
+ ],
+ "still_no_paper": 102667
+}
