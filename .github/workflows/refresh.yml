@@ -1,5 +1,9 @@
 name: Weekly refresh
 
+# Every Monday, search Europe PMC again for every trial with no paper found yet
+# (the January 2020 pilot and the full registry history), then rebuild the site data.
+# A run that reaches its time limit saves its place; the next run continues from there.
+
 on:
   schedule:
     - cron: "30 1 * * 1"
@@ -8,16 +12,23 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: weekly-refresh
+  cancel-in-progress: false
+
 jobs:
   refresh:
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 340
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Search for newly published papers
+      - name: Search again for newly published papers
+        env:
+          CHECK_MINUTES: "300"
+          CHECK_WORKERS: "4"
         run: python scripts/refresh_papers.py
       - name: Rebuild website data
         run: python scripts/build_site_data.py
@@ -25,6 +36,11 @@ jobs:
         run: |
           git config user.name "clinitally-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add data assets api
-          git diff --cached --quiet || git commit -m "Weekly refresh: update paper search and site data"
-          git push
+          git add data/paper_updates.json data/paper_check_state.json assets api
+          git diff --cached --quiet && exit 0
+          git commit -m "Weekly refresh: search again for papers and rebuild site data"
+          for i in 1 2 3 4 5; do
+            git pull --rebase -X theirs && git push && exit 0
+            sleep $((i * 10))
+          done
+          exit 1
