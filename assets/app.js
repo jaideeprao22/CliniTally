@@ -59,7 +59,7 @@
     if (c.in_progress) {
       return '<span class="live">Live</span> Every Monday, every trial with no paper found is searched again in Europe PMC. The first full pass is under way. ' + found;
     }
-    return 'Every Monday, every trial with no paper found is searched again in Europe PMC. The first weekly re-check is due on the coming Monday.';
+    return 'Every Monday, every trial with no paper found is searched again in Europe PMC.';
   }
 
   function kpi(v, l, hl) { return '<div class="card kpi' + (hl ? " hl" : "") + '"><div class="v">' + v + '</div><div class="l">' + l + '</div></div>'; }
@@ -108,10 +108,20 @@
     var T = D.totals;
     var sorted = D.registries.slice().sort(function (a, b) { return (b.pct_no_paper || 0) - (a.pct_no_paper || 0); });
     var top = D.sponsors.filter(function (s) { return s.n >= 3; }).slice(0, 8);
+    var H = D.history || {}, hn = H.n || 0;
+    var hp = (H.years || []).reduce(function (a, r) { return a + r.with_paper; }, 0);
     app.innerHTML =
-      '<h1>How many registered clinical trials in Asia have a published paper?</h1>' +
-      '<p class="lede">CliniTally takes every trial in a registry cohort, searches the literature for a journal paper that cites its registry ID, and checks how the trial was registered. ' +
-      'This release covers ' + T.registries + ' registries in 5 countries for trials registered in January 2020.</p>' +
+      '<h1>Asia\'s first live tracker of unreported clinical trial results</h1>' +
+      '<p class="lede">CliniTally follows ' + fmt(hn) + ' trials registered in five Asian registries, CTRI (India), ChiCTR (China), UMIN-CTR (Japan), CRiS (Korea) and TCTR (Thailand), and searches the literature every week for a journal paper that cites each trial\'s registry ID.</p>' +
+      '<div class="note">' + liveStatus() + '</div>' +
+      '<div class="grid kpis">' +
+      kpi(fmt(hn), "Trials tracked") +
+      kpi((hn ? (100 * (hn - hp) / hn).toFixed(1) : "0") + "%", "No journal paper found", true) +
+      kpi((H.regs || []).length, "Asian registries") +
+      '</div>' +
+      '<p><a href="#/history">Year by year, registry by registry →</a></p>' +
+      '<h2>January 2020 cohort: full records</h2>' +
+      '<p class="lede">Every trial registered in January 2020 in ' + T.registries + ' registries in 5 countries, read in full: sponsor, ethics committee, sample size and registration timing. The figures below are for this cohort.</p>' +
       '<div class="grid kpis">' +
       kpi(fmt(T.n), "Trials checked") +
       kpi(T.pct_no_paper + "%", "No paper found after about 5 years", true) +
@@ -562,7 +572,7 @@
       }).join("") + '</tbody></table></div>' +
       '<p class="muted small" style="margin-top:10px">These are plain files with stable addresses, updated whenever the site data is rebuilt. No key or sign-up is needed. Raw search files are in the <a href="' + REPO + '/tree/main/data">GitHub data folder</a>.</p>' +
       '<h2>Newly found papers</h2><div class="note">' + liveStatus() + '</div>' + newly +
-      '<h2>Cite</h2><div class="card"><p>Rao M., Jaideep. CliniTally: clinical trial results across Asian registries. ' + SITE + '</p><p class="muted small">Licence: MIT. A Zenodo DOI will be added at the first full release.</p></div>';
+      '<h2>Cite</h2><div class="card"><p>Rao M., Jaideep. CliniTally: Asia\'s first live tracker of unreported clinical trial results. ' + SITE + '</p><p class="muted small">Licence: MIT. A Zenodo DOI will be added at the first full release.</p></div>';
   }
 
   function report() {
@@ -605,7 +615,7 @@
 
   function about() {
     app.innerHTML = '<h1>About CliniTally</h1>' +
-      '<p class="lede">CliniTally is an open tracker of clinical trial results across Asian trial registries, built by Dr. Jaideep Rao M., MBBS, MD Community Medicine.</p>' +
+      '<p class="lede">CliniTally is Asia\'s first live tracker of unreported clinical trial results, built by Dr. Jaideep Rao M., MBBS, MD Community Medicine.</p>' +
       '<div class="grid two"><div class="card"><h3>Who it is for</h3><p>Research-integrity researchers, registries and regulators, ethics committees, journal editors, systematic reviewers, patient groups and journalists.</p></div>' +
       '<div class="card"><h3>Open by design</h3><p>All code and data are on <a href="' + REPO + '">GitHub</a> under the MIT License. See <a href="#/data">Data and API</a>.</p></div>' +
       '<div class="card"><h3>Corrections</h3><p>Found a paper we missed? <a href="#/report">Report a result</a>.</p></div></div>' +

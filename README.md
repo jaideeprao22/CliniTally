@@ -1,6 +1,10 @@
 # CliniTally
 
-An open tracker of clinical trial results across Asian trial registries. For each registered trial, CliniTally searches the literature for a journal paper that cites the trial's registry ID.
+**Asia's first live tracker of unreported clinical trial results.**
+
+CliniTally follows 128,589 trials registered in five Asian registries and searches the literature every week for a journal paper that cites each trial's registry ID.
+
+Searches made in December 2026 in English, Chinese, Japanese and Korean, and on GitHub, found no other open tracker of result reporting across Asian trial registries that is updated on a schedule.
 
 **Pilot release:** trials registered in January 2020 in six registries: CTRI (India), ChiCTR (China), JPRN-UMIN and jRCT (Japan), TCTR (Thailand) and IRCT (Iran). A total of 917 trials were checked.
 
