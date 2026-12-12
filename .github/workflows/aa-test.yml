@@ -1,0 +1,35 @@
+name: API Anything test (jRCT, IRCT)
+on:
+  push:
+    branches: [aa-test]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    env:
+      API_ANYTHING_LOCAL_ONLY: "1"
+    steps:
+      - uses: actions/setup-node@v4
+        with: { node-version: "22" }
+      - name: Look at the registry pages
+        run: |
+          mkdir -p out
+          UA="Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/130 Safari/537.36"
+          for u in https://jrct.mhlw.go.jp/ https://jrct.mhlw.go.jp/search https://irct.behdasht.gov.ir/ https://irct.behdasht.gov.ir/search "https://irct.behdasht.gov.ir/trial/50000"; do
+            f=out/$(echo "$u" | tr -c 'a-zA-Z0-9' '_').html
+            code=$(curl -sL -A "$UA" --max-time 40 -o "$f" -w "%{http_code} %{url_effective}" "$u" || echo fail)
+            echo "== $u -> $code size=$(wc -c <"$f" 2>/dev/null)"
+            grep -oiE '<form[^>]*>|name="[^"]+"|href="[^"]*(trial|detail|search|result)[^"]*"' "$f" 2>/dev/null | sort -u | head -40
+          done
+      - name: Learn IRCT trial page
+        continue-on-error: true
+        run: npx -y api-anything learn 'https://irct.behdasht.gov.ir/trial/{id}' --args id=50000 --args2 id=60000 --args3 id=70000 2>&1 | tee out/learn_irct_trial.txt | head -150
+      - name: Learn IRCT search
+        continue-on-error: true
+        run: npx -y api-anything learn 'https://irct.behdasht.gov.ir/search/result?query={q}' --args q=diabetes --args2 q=asthma --args3 q=malaria 2>&1 | tee out/learn_irct_search.txt | head -150
+      - name: Learn jRCT search
+        continue-on-error: true
+        run: npx -y api-anything learn 'https://jrct.mhlw.go.jp/search?keyword={q}' --args q=diabetes --args2 q=asthma --args3 q=cancer 2>&1 | tee out/learn_jrct_search.txt | head -150
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: aa-test, path: out }
