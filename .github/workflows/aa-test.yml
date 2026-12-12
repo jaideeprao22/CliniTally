@@ -1,4 +1,4 @@
-name: API Anything test (jRCT, IRCT)
+name: API Anything test (rctportal)
 on:
   push:
     branches: [aa-test]
@@ -8,28 +8,30 @@ jobs:
     timeout-minutes: 40
     env:
       API_ANYTHING_LOCAL_ONLY: "1"
+      API_ANYTHING_PLAINTEXT: "1"
     steps:
       - uses: actions/setup-node@v4
         with: { node-version: "22" }
-      - name: Look at the registry pages
+      - name: Reach rctportal and list jRCT trials
         run: |
-          mkdir -p out
           UA="Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/130 Safari/537.36"
-          for u in https://jrct.mhlw.go.jp/ https://jrct.mhlw.go.jp/search https://irct.behdasht.gov.ir/ https://irct.behdasht.gov.ir/search "https://irct.behdasht.gov.ir/trial/50000"; do
-            f=out/$(echo "$u" | tr -c 'a-zA-Z0-9' '_').html
-            code=$(curl -sL -A "$UA" --max-time 40 -o "$f" -w "%{http_code} %{url_effective}" "$u" || echo fail)
-            echo "== $u -> $code size=$(wc -c <"$f" 2>/dev/null)"
-            grep -oiE '<form[^>]*>|name="[^"]+"|href="[^"]*(trial|detail|search|result)[^"]*"' "$f" 2>/dev/null | sort -u | head -40
-          done
-      - name: Learn IRCT trial page
+          curl -sL -A "$UA" -c jar -b jar --max-time 60 -o home.html -w "home %{http_code}\n" https://rctportal.mhlw.go.jp/ || echo "home failed"
+          curl -sL -A "$UA" -c jar -b jar --max-time 60 -o r1.html -w "search %{http_code}\n" --data-urlencode "q=jRCT" --data "t=1" https://rctportal.mhlw.go.jp/result || echo "search failed"
+          grep -oE '[0-9,]+件' r1.html | head -3 || true
+          echo "detail links:"; grep -oE 'href="/detail/[^"]+"' r1.html | sed 's/&amp;/\&/g' | head -5 || true
+          echo "result links:"; grep -oE 'href="/result[^"]+"' r1.html | sed 's/&amp;/\&/g' | sort -u | head -8 || true
+          P2=$(grep -oE 'href="/result[^"]*page=2[^"]*"' r1.html | head -1 | sed -E 's/href="|"$//g; s/&amp;/\&/g' || true)
+          echo "page2 link: $P2"
+          if [ -n "$P2" ]; then curl -sL -A "$UA" -c jar -b jar --max-time 60 -o r2.html -w "page2 %{http_code}\n" "https://rctportal.mhlw.go.jp$P2"; grep -oE 'jRCT[a-z0-9]{8,12}' r2.html | sort -u | head -5 || true; fi
+          D=$(grep -oE 'href="/detail/[^"]+"' r1.html | head -1 | sed -E 's/href="|"$//g; s/&amp;/\&/g' || true)
+          echo "detail: $D"
+          if [ -n "$D" ]; then curl -sL -A "$UA" --max-time 60 -o d.html -w "detail %{http_code}\n" "https://rctportal.mhlw.go.jp$D"; grep -oE '(公表日|登録日|First|Date)[^<]{0,60}' d.html | head -5 || true; fi
+          grep -oE 'jRCT[a-z0-9]{8,12}' r1.html | sort -u | head -3 > ids.txt || true; cat ids.txt
+      - name: Learn rctportal detail page
         continue-on-error: true
-        run: npx -y api-anything learn 'https://irct.behdasht.gov.ir/trial/{id}' --args id=50000 --args2 id=60000 --args3 id=70000 2>&1 | tee out/learn_irct_trial.txt | head -150
-      - name: Learn IRCT search
-        continue-on-error: true
-        run: npx -y api-anything learn 'https://irct.behdasht.gov.ir/search/result?query={q}' --args q=diabetes --args2 q=asthma --args3 q=malaria 2>&1 | tee out/learn_irct_search.txt | head -150
-      - name: Learn jRCT search
-        continue-on-error: true
-        run: npx -y api-anything learn 'https://jrct.mhlw.go.jp/search?keyword={q}' --args q=diabetes --args2 q=asthma --args3 q=cancer 2>&1 | tee out/learn_jrct_search.txt | head -150
-      - uses: actions/upload-artifact@v4
-        if: always()
-        with: { name: aa-test, path: out }
+        run: |
+          D=$(grep -oE 'href="/detail/[^"]+"' r1.html | head -1 | sed -E 's/href="|"$//g; s/&amp;/\&/g')
+          mapfile -t I < ids.txt
+          T=$(echo "$D" | sed -E "s/${I[0]}/{id}/")
+          echo "template: https://rctportal.mhlw.go.jp$T"
+          npx -y api-anything learn "https://rctportal.mhlw.go.jp$T" --args id=${I[0]} --args2 id=${I[1]} --args3 id=${I[2]} 2>&1 | cut -c1-3000 | head -60
