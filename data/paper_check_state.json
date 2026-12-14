@@ -1,17 +1,26 @@
 {
- "cycle_started": "2026-12-11",
+ "cycle_started": "2026-12-14",
  "cursor": "",
- "last_full_check": "2026-12-11",
+ "last_full_check": "2026-12-14",
  "last_run": {
-  "date": "2026-12-11",
-  "trials_checked": 102670,
-  "new_papers": 3,
-  "minutes": 194.4,
+  "date": "2026-12-14",
+  "trials_checked": 102667,
+  "new_papers": 16,
+  "minutes": 277.5,
   "finished_cycle": true,
   "stopped": "",
   "error": ""
  },
  "runs": [
+  {
+   "date": "2026-12-14",
+   "trials_checked": 102667,
+   "new_papers": 16,
+   "minutes": 277.5,
+   "finished_cycle": true,
+   "stopped": "",
+   "error": ""
+  },
   {
    "date": "2026-12-11",
    "trials_checked": 102670,
@@ -22,5 +31,5 @@
    "error": ""
   }
  ],
- "still_no_paper": 102667
+ "still_no_paper": 102651
 }

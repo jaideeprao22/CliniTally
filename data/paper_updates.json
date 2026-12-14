@@ -8,6 +8,15 @@
   "pmid": "43160788",
   "source": "weekly re-check"
  },
+ "CTRI/2021/09/036394": {
+  "doi": "10.1007/s11255-026-05527-0",
+  "first_year": 2026,
+  "found_on": "2026-12-14",
+  "journal_hits": 1,
+  "paper_title": "Laparoscopic extravesical versus transvesical repair for vesicovaginalfistula: a randomized controlled trial.",
+  "pmid": "43167488",
+  "source": "weekly re-check"
+ },
  "CTRI/2022/04/041743": {
   "doi": "10.1089/acu.2024.0065",
   "first_year": 2025,
@@ -17,6 +26,15 @@
   "pmid": "41573156",
   "source": "weekly re-check"
  },
+ "CTRI/2022/09/045302": {
+  "doi": "10.1007/s00394-026-04185-3",
+  "first_year": 2026,
+  "found_on": "2026-12-14",
+  "journal_hits": 1,
+  "paper_title": "Efficacy and safety of probiotic supplementation on serum testosterone levels, inflammatory biomarkers and oxidative stress in women with polycystic ovarian syn",
+  "pmid": "43171009",
+  "source": "weekly re-check"
+ },
  "ChiCTR1800015326": {
   "doi": "10.1002/pan.70350",
   "first_year": 2026,
@@ -24,6 +42,132 @@
   "journal_hits": 1,
   "paper_title": "Absorption Pharmacokinetics and Dose-Exposure Predictions of Intranasal Dexmedetomidine in Young Children.",
   "pmid": "43164772",
+  "source": "weekly re-check"
+ },
+ "ChiCTR2000034163": {
+  "doi": "10.3390/healthcare14234105",
+  "first_year": 2026,
+  "found_on": "2026-12-14",
+  "journal_hits": 1,
+  "paper_title": "Patient Education for Knee Osteoarthritis in Low- and Middle-Income Countries: A Systematic Review and Meta-Analysis of Randomised Controlled Trials.",
+  "pmid": "43173639",
+  "source": "weekly re-check"
+ },
+ "ChiCTR2000034614": {
+  "doi": "10.1186/s12938-026-01614-6",
+  "first_year": 2026,
+  "found_on": "2026-12-14",
+  "journal_hits": 1,
+  "paper_title": "Feasibility and preliminary efficacy of a soft robotic glove for hand rehabilitation in early subacute stroke: a pilot investigation. ",
+  "pmid": "43181904",
+  "source": "weekly re-check"
+ },
+ "ChiCTR2000038871": {
+  "doi": "10.3390/ijms272310768",
+  "first_year": 2026,
+  "found_on": "2026-12-14",
+  "journal_hits": 1,
+  "paper_title": "Unraveling the Complexities of Sensorineural Hearing Loss: Emerging Gene Therapy and Pharmacological Strategies.",
+  "pmid": "43176206",
+  "source": "weekly re-check"
+ },
+ "ChiCTR2100041662": {
+  "doi": "10.1155/jnme/6271016",
+  "first_year": 2026,
+  "found_on": "2026-12-14",
+  "journal_hits": 2,
+  "paper_title": "Dietary Fiber Supplementation Selectively Reduces Daytime Systolic Blood Pressure and Modulates Renin in Hypertensive Patients: A Randomized Controlled Trial.",
+  "pmid": "43178705",
+  "source": "weekly re-check"
+ },
+ "ChiCTR2100043010": {
+  "doi": "10.3390/ijms272310768",
+  "first_year": 2026,
+  "found_on": "2026-12-14",
+  "journal_hits": 1,
+  "paper_title": "Unraveling the Complexities of Sensorineural Hearing Loss: Emerging Gene Therapy and Pharmacological Strategies.",
+  "pmid": "43176206",
+  "source": "weekly re-check"
+ },
+ "ChiCTR2100043586": {
+  "doi": "10.3390/ijms272310768",
+  "first_year": 2026,
+  "found_on": "2026-12-14",
+  "journal_hits": 1,
+  "paper_title": "Unraveling the Complexities of Sensorineural Hearing Loss: Emerging Gene Therapy and Pharmacological Strategies.",
+  "pmid": "43176206",
+  "source": "weekly re-check"
+ },
+ "ChiCTR2100054952": {
+  "doi": "10.3390/biology15232227",
+  "first_year": 2026,
+  "found_on": "2026-12-14",
+  "journal_hits": 1,
+  "paper_title": "Natural Products as Ovarian Protectants in Experimental Premature Ovarian Insufficiency: Follicular Targets, Context-Dependent Mechanisms, and Translational Bar",
+  "pmid": "43177413",
+  "source": "weekly re-check"
+ },
+ "ChiCTR2200056554": {
+  "doi": "10.3390/ijms272310768",
+  "first_year": 2026,
+  "found_on": "2026-12-14",
+  "journal_hits": 1,
+  "paper_title": "Unraveling the Complexities of Sensorineural Hearing Loss: Emerging Gene Therapy and Pharmacological Strategies.",
+  "pmid": "43176206",
+  "source": "weekly re-check"
+ },
+ "ChiCTR2200058099": {
+  "doi": "10.1186/s12883-026-05466-4",
+  "first_year": 2026,
+  "found_on": "2026-12-14",
+  "journal_hits": 1,
+  "paper_title": "Changes in cerebral motor cortex hemodynamics in stroke patients with limb motor dysfunction under different states: a functional near-infrared spectroscopy stu",
+  "pmid": "43173446",
+  "source": "weekly re-check"
+ },
+ "JPRN-UMIN000024323": {
+  "doi": "10.3390/cancers18233907",
+  "first_year": 2026,
+  "found_on": "2026-12-14",
+  "journal_hits": 1,
+  "paper_title": "Minimally Invasive Surgery Beyond the Total Mesorectal Excision Plane for Rectal Cancer: A Systematic Review with Exploratory Meta-Analysis of Recurrence Propor",
+  "pmid": "43173956",
+  "source": "weekly re-check"
+ },
+ "JPRN-UMIN000048574": {
+  "doi": "10.2344/25-0005",
+  "first_year": 2026,
+  "found_on": "2026-12-14",
+  "journal_hits": 1,
+  "paper_title": "Comparison of the Effects of Remimazolam and Propofol, With Epinephrine-containing Lidocaine, on Rocuronium-induced Muscle Relaxation.",
+  "pmid": "42307548",
+  "source": "weekly re-check"
+ },
+ "JPRN-UMIN000049112": {
+  "doi": "10.3390/jcm15239568",
+  "first_year": 2026,
+  "found_on": "2026-12-14",
+  "journal_hits": 1,
+  "paper_title": "Exploratory Study of Plasma HMGB1 Dynamics in Chronic Pain Patients with Different Backgrounds.",
+  "pmid": "43175519",
+  "source": "weekly re-check"
+ },
+ "KCT0007565": {
+  "doi": "10.1007/s10068-025-02075-8",
+  "first_year": 2026,
+  "found_on": "2026-12-14",
+  "journal_hits": 1,
+  "paper_title": "Effect of oral intake of lactic acid bacterium fermented rice germ extract (LFRGE) on human skin: a randomized, double-blinded, placebo-controlled study.",
+  "pmid": "41695810",
+  "source": "weekly re-check"
+ },
+ "TCTR20210929004": {
+  "doi": "10.1016/j.ctro.2026.101329",
+  "first_year": 2027,
+  "found_on": "2026-12-14",
+  "journal_hits": 1,
+  "paper_title": "Dosimetric and clinical outcomes of hyaluronic acid rectal spacer in MRI-guided adaptive brachytherapy for cervical Cancer: A phase II randomized controlled tri",
+  "pmid": "43168964",
   "source": "weekly re-check"
  }
 }
