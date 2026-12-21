@@ -8,6 +8,15 @@
   "pmid": "43160788",
   "source": "weekly re-check"
  },
+ "CTRI/2020/10/028737": {
+  "doi": "",
+  "first_year": 2026,
+  "found_on": "2026-12-21",
+  "journal_hits": 1,
+  "paper_title": "Pre-arousal surgical plethysmographic index for prediction of early postoperative pain during isoflurane-versus sevoflurane-based anaesthesia: A prospective obs",
+  "pmid": "",
+  "source": "weekly re-check"
+ },
  "CTRI/2021/09/036394": {
   "doi": "10.1007/s11255-026-05527-0",
   "first_year": 2026,
@@ -15,6 +24,15 @@
   "journal_hits": 1,
   "paper_title": "Laparoscopic extravesical versus transvesical repair for vesicovaginalfistula: a randomized controlled trial.",
   "pmid": "43167488",
+  "source": "weekly re-check"
+ },
+ "CTRI/2021/12/038402": {
+  "doi": "10.1002/msc.70326",
+  "first_year": 2026,
+  "found_on": "2026-12-21",
+  "journal_hits": 1,
+  "paper_title": "Effect of Postural Respiration Techniques on Pain and Range of Motion in Patients With Chronic Neck Pain: A Randomized Controlled Trial Featuring a Novel Sensor",
+  "pmid": "43188975",
   "source": "weekly re-check"
  },
  "CTRI/2022/04/041743": {
@@ -44,6 +62,33 @@
   "pmid": "43164772",
   "source": "weekly re-check"
  },
+ "ChiCTR1800018545": {
+  "doi": "10.1002/14651858.cd016062",
+  "first_year": 2025,
+  "found_on": "2026-12-21",
+  "journal_hits": 2,
+  "paper_title": "Multimodal health behaviour-changing interventions for adolescents living with obesity.",
+  "pmid": "41410207",
+  "source": "weekly re-check"
+ },
+ "ChiCTR1900021058": {
+  "doi": "10.2147/dddt.s642781",
+  "first_year": 2026,
+  "found_on": "2026-12-21",
+  "journal_hits": 1,
+  "paper_title": "Effects of &lt;i&gt;Panax ginseng&lt;/i&gt; and Its Bioactive Constituents on ISO-Induced Myocardial Injury: A Systematic Review.",
+  "pmid": "43190052",
+  "source": "weekly re-check"
+ },
+ "ChiCTR1900027945": {
+  "doi": "",
+  "first_year": null,
+  "found_on": "2026-12-21",
+  "journal_hits": 1,
+  "paper_title": "Study on bacteria, fungi and skin barrier function in the genital region of healthy adult males",
+  "pmid": "",
+  "source": "weekly re-check"
+ },
  "ChiCTR2000034163": {
   "doi": "10.3390/healthcare14234105",
   "first_year": 2026,
@@ -60,6 +105,15 @@
   "journal_hits": 1,
   "paper_title": "Feasibility and preliminary efficacy of a soft robotic glove for hand rehabilitation in early subacute stroke: a pilot investigation. ",
   "pmid": "43181904",
+  "source": "weekly re-check"
+ },
+ "ChiCTR2000035807": {
+  "doi": "10.3389/fmolb.2026.2012569",
+  "first_year": 2026,
+  "found_on": "2026-12-21",
+  "journal_hits": 1,
+  "paper_title": "Potential serum biomarkers for idiopathic pulmonary fibrosis based on metabolomics.",
+  "pmid": "43189310",
   "source": "weekly re-check"
  },
  "ChiCTR2000038871": {
@@ -98,6 +152,24 @@
   "pmid": "43176206",
   "source": "weekly re-check"
  },
+ "ChiCTR2100048041": {
+  "doi": "10.1002/14651858.cd016062",
+  "first_year": 2025,
+  "found_on": "2026-12-21",
+  "journal_hits": 2,
+  "paper_title": "Multimodal health behaviour-changing interventions for adolescents living with obesity.",
+  "pmid": "41410207",
+  "source": "weekly re-check"
+ },
+ "ChiCTR2100049784": {
+  "doi": "10.1007/s00262-026-04579-6",
+  "first_year": 2026,
+  "found_on": "2026-12-21",
+  "journal_hits": 1,
+  "paper_title": "Efficacy and safety of adjuvant sintilimab monotherapy in high-risk resected esophageal squamous cell carcinoma: a prospective, single-arm phase II trial.",
+  "pmid": "43203286",
+  "source": "weekly re-check"
+ },
  "ChiCTR2100054952": {
   "doi": "10.3390/biology15232227",
   "first_year": 2026,
@@ -105,6 +177,15 @@
   "journal_hits": 1,
   "paper_title": "Natural Products as Ovarian Protectants in Experimental Premature Ovarian Insufficiency: Follicular Targets, Context-Dependent Mechanisms, and Translational Bar",
   "pmid": "43177413",
+  "source": "weekly re-check"
+ },
+ "ChiCTR2200055384": {
+  "doi": "10.1371/journal.pone.0364554",
+  "first_year": 2026,
+  "found_on": "2026-12-21",
+  "journal_hits": 1,
+  "paper_title": "Recombinant human epidermal growth factor gel combined with urea ointment versus urea ointment alone for moderate-to-severe hand-foot syndrome induced by multi-",
+  "pmid": "43210809",
   "source": "weekly re-check"
  },
  "ChiCTR2200056554": {
@@ -116,6 +197,15 @@
   "pmid": "43176206",
   "source": "weekly re-check"
  },
+ "ChiCTR2200057284": {
+  "doi": "10.2147/dddt.s615732",
+  "first_year": 2026,
+  "found_on": "2026-12-21",
+  "journal_hits": 1,
+  "paper_title": "Preadministration of a Small Dose Nalmefene on Preventing Sufentanil-Induced Cough During General Anesthesia Induction: A Double-Blind Randomized Controlled Tri",
+  "pmid": "43190016",
+  "source": "weekly re-check"
+ },
  "ChiCTR2200058099": {
   "doi": "10.1186/s12883-026-05466-4",
   "first_year": 2026,
@@ -125,6 +215,24 @@
   "pmid": "43173446",
   "source": "weekly re-check"
  },
+ "ChiCTR2200060057": {
+  "doi": "10.1016/j.rpth.2026.106967",
+  "first_year": 2026,
+  "found_on": "2026-12-21",
+  "journal_hits": 1,
+  "paper_title": "Hetrombopag in promoting platelet engraftment after hematopoietic stem cell transplantation: a multicenter, single-arm, phase 2 study.",
+  "pmid": "43189141",
+  "source": "weekly re-check"
+ },
+ "ChiCTR2200065291": {
+  "doi": "10.1186/s12871-026-04309-6",
+  "first_year": 2026,
+  "found_on": "2026-12-21",
+  "journal_hits": 1,
+  "paper_title": "Esketamine reduces acute postoperative pain after short laparoscopic surgery in children: a randomized controlled trial.",
+  "pmid": "43188031",
+  "source": "weekly re-check"
+ },
  "JPRN-UMIN000024323": {
   "doi": "10.3390/cancers18233907",
   "first_year": 2026,
@@ -132,6 +240,24 @@
   "journal_hits": 1,
   "paper_title": "Minimally Invasive Surgery Beyond the Total Mesorectal Excision Plane for Rectal Cancer: A Systematic Review with Exploratory Meta-Analysis of Recurrence Propor",
   "pmid": "43173956",
+  "source": "weekly re-check"
+ },
+ "JPRN-UMIN000031362": {
+  "doi": "10.1016/j.jcms.2026.109981",
+  "first_year": 2026,
+  "found_on": "2026-12-21",
+  "journal_hits": 1,
+  "paper_title": "Surgical accuracy and postoperative skeletal stability after conventional versus digital planning in skeletal class III orthognathic surgery: a randomized clini",
+  "pmid": "43192429",
+  "source": "weekly re-check"
+ },
+ "JPRN-UMIN000036968": {
+  "doi": "10.3390/jcm12134433",
+  "first_year": 2023,
+  "found_on": "2026-12-21",
+  "journal_hits": 1,
+  "paper_title": "Factors Affecting Transcranial Motor-Evoked Potential Measurements Using Single-Train Stimulation with an Increased Number of Pulses during Adolescent Scoliosis",
+  "pmid": "37445468",
   "source": "weekly re-check"
  },
  "JPRN-UMIN000048574": {
