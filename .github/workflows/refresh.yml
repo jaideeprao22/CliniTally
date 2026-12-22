@@ -25,6 +25,8 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - name: Add history collected since last week
+        run: bash scripts/collected.sh restore
       - name: Search again for newly published papers
         env:
           CHECK_MINUTES: "300"
@@ -36,7 +38,7 @@ jobs:
         run: |
           git config user.name "clinitally-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add data/paper_updates.json data/paper_check_state.json assets api
+          git add data/history data/paper_updates.json data/paper_check_state.json assets api
           git diff --cached --quiet && exit 0
           git commit -m "Weekly refresh: search again for papers and rebuild site data"
           for i in 1 2 3 4 5; do
