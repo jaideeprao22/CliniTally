@@ -1,0 +1,8 @@
+{
+  "ignoreCommand": "git diff --quiet HEAD^ HEAD -- . ':(exclude)data' ':(exclude)scripts' ':(exclude)docs' ':(exclude).github'",
+  "git": {
+    "deploymentEnabled": {
+      "collected": false
+    }
+  }
+}
