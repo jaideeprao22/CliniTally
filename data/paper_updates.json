@@ -260,6 +260,33 @@
   "pmid": "37445468",
   "source": "weekly re-check"
  },
+ "JPRN-UMIN000041245": {
+  "doi": "10.1113/ep094352",
+  "first_year": 2026,
+  "found_on": "2026-12-28",
+  "journal_hits": 1,
+  "paper_title": "Effects of nasal high-flow therapy on cardiorespiratory function during propofol sedation: A randomized crossover study in healthy volunteers.",
+  "pmid": "43193457",
+  "source": "weekly re-check"
+ },
+ "JPRN-UMIN000046261": {
+  "doi": "10.1007/s10877-026-01520-1",
+  "first_year": 2026,
+  "found_on": "2026-12-28",
+  "journal_hits": 1,
+  "paper_title": "A tablet-based augmented reality system to reduce preoperative anxiety in pediatric patients: a quasi-experimental pilot study.",
+  "pmid": "42900299",
+  "source": "weekly re-check"
+ },
+ "JPRN-UMIN000048463": {
+  "doi": "10.1007/s13555-026-01976-8",
+  "first_year": 2026,
+  "found_on": "2026-12-28",
+  "journal_hits": 1,
+  "paper_title": "A Real-World Prospective Study of Upadacitinib in Atopic Dermatitis with Prurigo Nodules in Japan.",
+  "pmid": "43184938",
+  "source": "weekly re-check"
+ },
  "JPRN-UMIN000048574": {
   "doi": "10.2344/25-0005",
   "first_year": 2026,
@@ -278,6 +305,51 @@
   "pmid": "43175519",
   "source": "weekly re-check"
  },
+ "JPRN-UMIN000049305": {
+  "doi": "10.1016/j.arrct.2026.100713",
+  "first_year": 2026,
+  "found_on": "2026-12-28",
+  "journal_hits": 1,
+  "paper_title": "Long-Term Effects of Wearable Transcutaneous Electrical Nerve Stimulation Combined With a Home Exercise Program: A Double-Blind Randomized Feasibility Trial.",
+  "pmid": "43201500",
+  "source": "weekly re-check"
+ },
+ "JPRN-UMIN000049685": {
+  "doi": "",
+  "first_year": 2026,
+  "found_on": "2026-12-28",
+  "journal_hits": 1,
+  "paper_title": "The Japanese Intensive care PAtient Database (JIPAD): evolution of a national critical care registry",
+  "pmid": "",
+  "source": "weekly re-check"
+ },
+ "KCT0002413": {
+  "doi": "10.1002/14651858.cd016062",
+  "first_year": 2025,
+  "found_on": "2026-12-28",
+  "journal_hits": 1,
+  "paper_title": "Multimodal health behaviour-changing interventions for adolescents living with obesity.",
+  "pmid": "41410207",
+  "source": "weekly re-check"
+ },
+ "KCT0005250": {
+  "doi": "10.1007/s44470-025-00019-x",
+  "first_year": 2025,
+  "found_on": "2026-12-28",
+  "journal_hits": 1,
+  "paper_title": "Effect of self-viewing of sleep-apnoea videos on positive airway pressure adherence in moderate to severe obstructive sleep apnoea: a prospective, parallel-grou",
+  "pmid": "41678091",
+  "source": "weekly re-check"
+ },
+ "KCT0006726": {
+  "doi": "10.4162/nrp.2026.20.6.977",
+  "first_year": 2026,
+  "found_on": "2026-12-28",
+  "journal_hits": 1,
+  "paper_title": "Non-face-to-face intervention of sugar restriction management improved body composition and cardiovascular fitness in overweight and obese men engaging in brisk",
+  "pmid": "43196101",
+  "source": "weekly re-check"
+ },
  "KCT0007565": {
   "doi": "10.1007/s10068-025-02075-8",
   "first_year": 2026,
@@ -287,6 +359,33 @@
   "pmid": "41695810",
   "source": "weekly re-check"
  },
+ "KCT0007867": {
+  "doi": "10.1039/d6fo03665a",
+  "first_year": 2026,
+  "found_on": "2026-12-28",
+  "journal_hits": 1,
+  "paper_title": "Integrated diet-microbiome interactions associated with functional dyspepsia.",
+  "pmid": "43188937",
+  "source": "weekly re-check"
+ },
+ "TCTR20150727001": {
+  "doi": "10.1186/s12890-026-04657-6",
+  "first_year": 2026,
+  "found_on": "2026-12-28",
+  "journal_hits": 1,
+  "paper_title": "High-flow nasal cannula versus conventional oxygen therapy in adults with acute hypoxemic respiratory failure: an updated systematic review, meta-analysis and t",
+  "pmid": "43224272",
+  "source": "weekly re-check"
+ },
+ "TCTR20190123002": {
+  "doi": "10.2196/92445",
+  "first_year": 2026,
+  "found_on": "2026-12-28",
+  "journal_hits": 1,
+  "paper_title": "The Effect of a Combined Cognitive Training Program on Cognitive Abilities in Persons With Schizophrenia: Pilot Mixed Methods Randomized Controlled Trial.",
+  "pmid": "43222556",
+  "source": "weekly re-check"
+ },
  "TCTR20210929004": {
   "doi": "10.1016/j.ctro.2026.101329",
   "first_year": 2027,
@@ -294,6 +393,15 @@
   "journal_hits": 1,
   "paper_title": "Dosimetric and clinical outcomes of hyaluronic acid rectal spacer in MRI-guided adaptive brachytherapy for cervical Cancer: A phase II randomized controlled tri",
   "pmid": "43168964",
+  "source": "weekly re-check"
+ },
+ "jRCT1080225033": {
+  "doi": "10.3389/fmolb.2026.1999769",
+  "first_year": 2026,
+  "found_on": "2026-12-28",
+  "journal_hits": 1,
+  "paper_title": "Oncolytic virus immunotherapy for hepatocellular, gastric, and colorectal cancers.",
+  "pmid": "43195457",
   "source": "weekly re-check"
  }
 }
