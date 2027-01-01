@@ -67,6 +67,7 @@ tr:last-child td{border-bottom:none}
 .mini div{height:100%;background:var(--bad);opacity:.8}
 .foot{border-top:1px solid var(--line);background:#fff;font-size:14px;color:var(--muted)}
 .foot-in{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:16px 20px}
+.foot-in details{flex-basis:100%}.foot-in summary{cursor:pointer;padding:6px 0}.foot-in details p{max-width:680px;margin:4px 0 0}
 code{background:#eef1f6;padding:1px 6px;border-radius:4px;font-size:14px}
 .tablewrap{overflow-x:auto}
 @media (max-width:680px){
